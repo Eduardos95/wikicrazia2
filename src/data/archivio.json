@@ -1,0 +1,2120 @@
+{
+ "versione": 1,
+ "generato": "2026-12-09",
+ "indicatori": {
+  "arope": {
+   "id": "arope",
+   "titolo": "Persone a rischio di povertà o esclusione sociale",
+   "unita": "% della popolazione",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "ilc_peps01n",
+   "dataset_titolo": "Persons at risk of poverty or social exclusion by age and sex",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_peps01n?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC&age=TOTAL&sex=T",
+   "aggiornato": "2026-12-08",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 28.4,
+     "2016": 27.8,
+     "2017": 25.9,
+     "2018": 25.7,
+     "2019": 24.6,
+     "2020": 24.9,
+     "2021": 25.2,
+     "2022": 24.4,
+     "2023": 22.8,
+     "2024": 23.1,
+     "2025": 22.6
+    },
+    "UE": {
+     "2015": 24.0,
+     "2016": 23.7,
+     "2017": 22.4,
+     "2018": 21.7,
+     "2019": 21.1,
+     "2020": 21.5,
+     "2021": 21.7,
+     "2022": 21.6,
+     "2023": 21.3,
+     "2024": 21.0,
+     "2025": 20.9
+    }
+   },
+   "anno": "2025"
+  },
+  "rischio_poverta": {
+   "id": "rischio_poverta",
+   "titolo": "Tasso di rischio di povertà (soglia: 60% del reddito mediano)",
+   "unita": "% della popolazione",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "ilc_li02",
+   "dataset_titolo": "At-risk-of-poverty rate by poverty threshold, age and sex - EU-SILC and ECHP surveys",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&statinfo=MED_EI&unit=PC&rskpovth=B_60&sex=T&age=TOTAL",
+   "aggiornato": "2026-12-08",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 19.9,
+     "2016": 20.6,
+     "2017": 20.3,
+     "2018": 20.3,
+     "2019": 20.1,
+     "2020": 20.0,
+     "2021": 20.1,
+     "2022": 20.1,
+     "2023": 18.9,
+     "2024": 18.9,
+     "2025": 18.6
+    },
+    "UE": {
+     "2015": 17.4,
+     "2016": 17.5,
+     "2017": 16.9,
+     "2018": 16.8,
+     "2019": 16.5,
+     "2020": 16.7,
+     "2021": 16.8,
+     "2022": 16.5,
+     "2023": 16.2,
+     "2024": 16.2,
+     "2025": 16.3
+    }
+   },
+   "anno": "2025"
+  },
+  "casa_sovraccarico": {
+   "id": "casa_sovraccarico",
+   "titolo": "Persone che spendono oltre il 40% del reddito disponibile per la casa",
+   "unita": "% della popolazione",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "ilc_lvho07a",
+   "dataset_titolo": "Housing cost overburden rate by age, sex and poverty status",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC&rskpovth=TOTAL&sex=T&age=TOTAL",
+   "aggiornato": "2026-12-08",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 8.6,
+     "2016": 9.6,
+     "2017": 8.2,
+     "2018": 8.2,
+     "2019": 8.7,
+     "2020": 7.2,
+     "2021": 7.2,
+     "2022": 6.6,
+     "2023": 5.7,
+     "2024": 5.1,
+     "2025": 5.0
+    },
+    "UE": {
+     "2015": 11.2,
+     "2016": 10.9,
+     "2017": 10.1,
+     "2018": 9.6,
+     "2019": 9.4,
+     "2020": 7.8,
+     "2021": 8.7,
+     "2022": 8.7,
+     "2023": 8.8,
+     "2024": 8.2,
+     "2025": 7.6
+    }
+   },
+   "anno": "2025"
+  },
+  "casa_sovraccarico_poveri": {
+   "id": "casa_sovraccarico_poveri",
+   "titolo": "Come sopra, solo persone sotto la soglia di rischio di povertà",
+   "unita": "% della popolazione povera",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "ilc_lvho07a",
+   "dataset_titolo": "Housing cost overburden rate by age, sex and poverty status",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC&rskpovth=B_60&sex=T&age=TOTAL",
+   "aggiornato": "2026-12-08",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 32.9,
+     "2016": 35.8,
+     "2017": 32.9,
+     "2018": 32.9,
+     "2019": 34.8,
+     "2020": 28.6,
+     "2021": 28.6,
+     "2022": 24.0,
+     "2023": 22.2,
+     "2024": 21.8,
+     "2025": 21.7
+    },
+    "UE": {
+     "2015": 39.1,
+     "2016": 38.7,
+     "2017": 37.5,
+     "2018": 36.1,
+     "2019": 35.3,
+     "2020": 31.4,
+     "2021": 34.1,
+     "2022": 33.1,
+     "2023": 33.2,
+     "2024": 31.1,
+     "2025": 29.0
+    }
+   },
+   "anno": "2025"
+  },
+  "proprietari": {
+   "id": "proprietari",
+   "titolo": "Persone che vivono in una casa di proprietà",
+   "unita": "% della popolazione",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "ilc_lvho02",
+   "dataset_titolo": "Distribution of population by tenure status, type of household and income group",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC&rskpovth=TOTAL&hhcomp=TOTAL&tenure=OWN",
+   "aggiornato": "2026-10-20",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 72.9,
+     "2016": 72.3,
+     "2017": 72.4,
+     "2018": 72.4,
+     "2019": 72.4,
+     "2020": 75.1,
+     "2021": 73.7,
+     "2022": 74.3,
+     "2023": 75.2,
+     "2024": 75.9,
+     "2025": 77.1
+    },
+    "UE": {
+     "2015": 70.2,
+     "2016": 70.1,
+     "2017": 70.0,
+     "2018": 69.9,
+     "2019": 69.8,
+     "2020": 70.0,
+     "2021": 69.8,
+     "2022": 69.1,
+     "2023": 69.1,
+     "2024": 68.4,
+     "2025": 68.5
+    }
+   },
+   "anno": "2025"
+  },
+  "prezzi_case": {
+   "id": "prezzi_case",
+   "titolo": "Indice dei prezzi delle abitazioni (2015 = 100)",
+   "unita": "indice",
+   "dec": 1,
+   "nota": "Prezzi di compravendita, media annua.",
+   "fonte": "Eurostat",
+   "dataset": "prc_hpi_a",
+   "dataset_titolo": "House price index - annual data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&purchase=TOTAL&unit=I15_A_AVG",
+   "aggiornato": "2026-10-01",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 100.0,
+     "2016": 100.3,
+     "2017": 99.2,
+     "2018": 98.6,
+     "2019": 98.5,
+     "2020": 100.4,
+     "2021": 103.0,
+     "2022": 106.9,
+     "2023": 108.3,
+     "2024": 111.7,
+     "2025": 116.2
+    },
+    "UE": {
+     "2015": 100.0,
+     "2016": 104.31,
+     "2017": 109.31,
+     "2018": 114.81,
+     "2019": 120.4,
+     "2020": 127.15,
+     "2021": 137.87,
+     "2022": 148.86,
+     "2023": 148.44,
+     "2024": 153.42,
+     "2025": 161.89
+    }
+   },
+   "anno": "2025"
+  },
+  "affitti": {
+   "id": "affitti",
+   "titolo": "Indice dei prezzi degli affitti effettivi (2015 = 100)",
+   "unita": "indice",
+   "dec": 1,
+   "nota": "Componente 'affitti effettivi' dell'indice armonizzato dei prezzi al consumo.",
+   "fonte": "Eurostat",
+   "dataset": "prc_hicp_aind",
+   "dataset_titolo": "HICP - annual data (average index and rate of change) (1996-2025)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&coicop=CP041&unit=INX_A_AVG",
+   "aggiornato": "2026-02-06",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 100.0,
+     "2016": 100.3,
+     "2017": 100.5,
+     "2018": 100.9,
+     "2019": 101.1,
+     "2020": 101.4,
+     "2021": 101.4,
+     "2022": 102.6,
+     "2023": 105.1,
+     "2024": 108.4,
+     "2025": 112.6
+    },
+    "UE": {
+     "2015": 100.0,
+     "2016": 101.07,
+     "2017": 102.36,
+     "2018": 103.64,
+     "2019": 105.16,
+     "2020": 106.62,
+     "2021": 107.95,
+     "2022": 110.02,
+     "2023": 113.29,
+     "2024": 116.83,
+     "2025": 120.51
+    }
+   },
+   "anno": "2025"
+  },
+  "occupazione": {
+   "id": "occupazione",
+   "titolo": "Tasso di occupazione 20-64 anni",
+   "unita": "% della popolazione 20-64",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "lfsi_emp_a",
+   "dataset_titolo": "Employment and labour force by sex and age - annual data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&indic_em=EMP_LFS&unit=PC_POP&age=Y20-64&sex=T",
+   "aggiornato": "2026-11-06",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 60.2,
+     "2016": 61.4,
+     "2017": 62.3,
+     "2018": 63.0,
+     "2019": 63.5,
+     "2020": 61.9,
+     "2021": 62.7,
+     "2022": 64.8,
+     "2023": 66.3,
+     "2024": 67.1,
+     "2025": 67.6
+    },
+    "UE": {
+     "2015": 68.5,
+     "2016": 69.6,
+     "2017": 70.9,
+     "2018": 71.9,
+     "2019": 72.7,
+     "2020": 71.7,
+     "2021": 73.0,
+     "2022": 74.6,
+     "2023": 75.3,
+     "2024": 75.7,
+     "2025": 76.1
+    }
+   },
+   "anno": "2025"
+  },
+  "disoccupazione": {
+   "id": "disoccupazione",
+   "titolo": "Tasso di disoccupazione 15-74 anni",
+   "unita": "% delle forze di lavoro",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "une_rt_a",
+   "dataset_titolo": "Unemployment by sex and age - annual data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC_ACT&age=Y15-74&sex=T",
+   "aggiornato": "2026-11-06",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 12.0,
+     "2016": 11.7,
+     "2017": 11.3,
+     "2018": 10.6,
+     "2019": 9.9,
+     "2020": 9.3,
+     "2021": 9.5,
+     "2022": 8.1,
+     "2023": 7.7,
+     "2024": 6.5,
+     "2025": 6.1
+    },
+    "UE": {
+     "2015": 10.2,
+     "2016": 9.3,
+     "2017": 8.3,
+     "2018": 7.4,
+     "2019": 6.8,
+     "2020": 7.2,
+     "2021": 7.1,
+     "2022": 6.2,
+     "2023": 6.1,
+     "2024": 6.0,
+     "2025": 6.0
+    }
+   },
+   "anno": "2025"
+  },
+  "disoccupazione_giovani": {
+   "id": "disoccupazione_giovani",
+   "titolo": "Tasso di disoccupazione 15-24 anni",
+   "unita": "% delle forze di lavoro 15-24",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "une_rt_a",
+   "dataset_titolo": "Unemployment by sex and age - annual data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&unit=PC_ACT&age=Y15-24&sex=T",
+   "aggiornato": "2026-11-06",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 40.3,
+     "2016": 37.7,
+     "2017": 34.6,
+     "2018": 32.2,
+     "2019": 29.2,
+     "2020": 29.8,
+     "2021": 29.7,
+     "2022": 23.7,
+     "2023": 22.7,
+     "2024": 20.3,
+     "2025": 20.6
+    },
+    "UE": {
+     "2015": 22.4,
+     "2016": 20.7,
+     "2017": 18.6,
+     "2018": 16.7,
+     "2019": 15.7,
+     "2020": 17.6,
+     "2021": 16.7,
+     "2022": 14.6,
+     "2023": 14.6,
+     "2024": 15.0,
+     "2025": 15.2
+    }
+   },
+   "anno": "2025"
+  },
+  "neet": {
+   "id": "neet",
+   "titolo": "Giovani 15-29 anni né occupati né in istruzione o formazione (NEET)",
+   "unita": "% dei 15-29 anni",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "edat_lfse_20",
+   "dataset_titolo": "Young persons neither in employment nor in education and training by labour status (NEET rates)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_20/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_20?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sex=T&age=Y15-29&training=NO_FE_NO_NFE&wstatus=NEMP&unit=PC",
+   "aggiornato": "2026-10-30",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 25.7,
+     "2016": 24.3,
+     "2017": 24.1,
+     "2018": 23.2,
+     "2019": 22.1,
+     "2020": 23.5,
+     "2021": 23.1,
+     "2022": 19.0,
+     "2023": 16.1,
+     "2024": 15.2,
+     "2025": 13.3
+    },
+    "UE": {
+     "2015": 15.2,
+     "2016": 14.5,
+     "2017": 13.7,
+     "2018": 13.1,
+     "2019": 12.5,
+     "2020": 13.8,
+     "2021": 13.1,
+     "2022": 11.7,
+     "2023": 11.3,
+     "2024": 11.2,
+     "2025": 11.0
+    }
+   },
+   "anno": "2025"
+  },
+  "abbandono": {
+   "id": "abbandono",
+   "titolo": "Abbandono precoce di istruzione e formazione (18-24 anni)",
+   "unita": "% dei 18-24 anni",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "edat_lfse_14",
+   "dataset_titolo": "Early leavers from education and training by labour status",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_14/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_14?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sex=T&age=Y18-24&wstatus=POP&unit=PC",
+   "aggiornato": "2026-10-30",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 14.7,
+     "2016": 13.8,
+     "2017": 14.0,
+     "2018": 14.3,
+     "2019": 13.3,
+     "2020": 14.2,
+     "2021": 12.7,
+     "2022": 11.5,
+     "2023": 10.5,
+     "2024": 9.8,
+     "2025": 8.2
+    },
+    "UE": {
+     "2015": 11.0,
+     "2016": 10.6,
+     "2017": 10.5,
+     "2018": 10.5,
+     "2019": 10.1,
+     "2020": 10.0,
+     "2021": 9.7,
+     "2022": 9.6,
+     "2023": 9.6,
+     "2024": 9.6,
+     "2025": 9.1
+    }
+   },
+   "anno": "2025"
+  },
+  "laureati": {
+   "id": "laureati",
+   "titolo": "Laureati (o titolo terziario) tra i 25-34 anni",
+   "unita": "% dei 25-34 anni",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "edat_lfse_03",
+   "dataset_titolo": "Population in private households by educational attainment level",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_03?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sex=T&age=Y25-34&isced11=ED5-8&unit=PC",
+   "aggiornato": "2026-10-30",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 25.2,
+     "2016": 25.6,
+     "2017": 26.9,
+     "2018": 27.9,
+     "2019": 27.9,
+     "2020": 28.6,
+     "2021": 28.3,
+     "2022": 29.2,
+     "2023": 30.6,
+     "2024": 31.6,
+     "2025": 31.1
+    },
+    "UE": {
+     "2015": 36.5,
+     "2016": 36.8,
+     "2017": 37.6,
+     "2018": 38.7,
+     "2019": 39.6,
+     "2020": 40.7,
+     "2021": 41.5,
+     "2022": 42.0,
+     "2023": 43.1,
+     "2024": 43.9,
+     "2025": 44.8
+    }
+   },
+   "anno": "2025"
+  },
+  "salario_netto_pps": {
+   "id": "salario_netto_pps",
+   "titolo": "Salario netto annuo, lavoratore single con salario medio, a parità di potere d'acquisto",
+   "unita": "euro PPS",
+   "dec": 0,
+   "nota": "Caso tipo: persona sola, senza figli, con il salario medio. Non descrive i lavoratori con salari più bassi.",
+   "fonte": "Eurostat",
+   "dataset": "earn_nt_net",
+   "dataset_titolo": "Annual net earnings",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_nt_net?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&currency=PPS&estruct=NET&ecase=P1_NCH_AW100",
+   "aggiornato": "2026-11-10",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 19776.99,
+     "2016": 20217.53,
+     "2017": 20391.11,
+     "2018": 20614.94,
+     "2019": 21156.18,
+     "2020": 22127.76,
+     "2021": 23272.86,
+     "2022": 23887.78,
+     "2023": 25143.94,
+     "2024": 27271.02,
+     "2025": 28495.76
+    },
+    "UE": {
+     "2015": 21320.07,
+     "2016": 21574.69,
+     "2017": 21936.65,
+     "2018": 22518.63,
+     "2019": 23152.02,
+     "2020": 23395.68,
+     "2021": 24372.13,
+     "2022": 25842.14,
+     "2023": 27482.02,
+     "2024": 28180.88,
+     "2025": 29350.21
+    }
+   },
+   "anno": "2025"
+  },
+  "salario_netto_eur": {
+   "id": "salario_netto_eur",
+   "titolo": "Salario netto annuo, lavoratore single con salario medio, in euro correnti",
+   "unita": "euro",
+   "dec": 0,
+   "nota": "Non corretto per le differenze di prezzi tra paesi.",
+   "fonte": "Eurostat",
+   "dataset": "earn_nt_net",
+   "dataset_titolo": "Annual net earnings",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_nt_net?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&currency=EUR&estruct=NET&ecase=P1_NCH_AW100",
+   "aggiornato": "2026-11-10",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 21051.62,
+     "2016": 21092.75,
+     "2017": 21138.65,
+     "2018": 21294.82,
+     "2019": 21500.18,
+     "2020": 22507.69,
+     "2021": 23511.64,
+     "2022": 23839.29,
+     "2023": 24592.51,
+     "2024": 26593.36,
+     "2025": 27787.67
+    },
+    "UE": {
+     "2015": 21953.76,
+     "2016": 22239.91,
+     "2017": 22597.24,
+     "2018": 23166.71,
+     "2019": 23849.6,
+     "2020": 24047.22,
+     "2021": 25104.11,
+     "2022": 26653.72,
+     "2023": 28323.92,
+     "2024": 28776.8,
+     "2025": 29953.62
+    }
+   },
+   "anno": "2025"
+  },
+  "debito": {
+   "id": "debito",
+   "titolo": "Debito pubblico lordo",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10dd_edpt1",
+   "dataset_titolo": "Government deficit/surplus, debt and associated data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=GD&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 135.0,
+     "2016": 134.5,
+     "2017": 134.0,
+     "2018": 134.5,
+     "2019": 134.2,
+     "2020": 154.7,
+     "2021": 146.1,
+     "2022": 138.4,
+     "2023": 134.0,
+     "2024": 134.3,
+     "2025": 136.7
+    },
+    "UE": {
+     "2015": 85.0,
+     "2016": 84.0,
+     "2017": 81.5,
+     "2018": 79.4,
+     "2019": 77.4,
+     "2020": 89.4,
+     "2021": 86.6,
+     "2022": 82.3,
+     "2023": 80.3,
+     "2024": 80.3,
+     "2025": 81.5
+    }
+   },
+   "anno": "2025"
+  },
+  "deficit": {
+   "id": "deficit",
+   "titolo": "Saldo di bilancio delle amministrazioni pubbliche (negativo = deficit)",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10dd_edpt1",
+   "dataset_titolo": "Government deficit/surplus, debt and associated data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=B9&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": -2.5,
+     "2016": -2.4,
+     "2017": -2.5,
+     "2018": -2.2,
+     "2019": -1.5,
+     "2020": -9.4,
+     "2021": -8.9,
+     "2022": -8.1,
+     "2023": -7.1,
+     "2024": -3.4,
+     "2025": -3.1
+    },
+    "UE": {
+     "2015": -1.9,
+     "2016": -1.4,
+     "2017": -0.9,
+     "2018": -0.4,
+     "2019": -0.5,
+     "2020": -6.7,
+     "2021": -4.6,
+     "2022": -3.1,
+     "2023": -3.4,
+     "2024": -3.1,
+     "2025": -3.1
+    }
+   },
+   "anno": "2025"
+  },
+  "interessi": {
+   "id": "interessi",
+   "titolo": "Spesa per interessi sul debito pubblico",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10dd_edpt1",
+   "dataset_titolo": "Government deficit/surplus, debt and associated data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=D41PAY&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 4.1,
+     "2016": 3.9,
+     "2017": 3.8,
+     "2018": 3.6,
+     "2019": 3.3,
+     "2020": 3.4,
+     "2021": 3.4,
+     "2022": 4.1,
+     "2023": 3.6,
+     "2024": 3.9,
+     "2025": 3.8
+    },
+    "UE": {
+     "2015": 2.2,
+     "2016": 2.0,
+     "2017": 1.8,
+     "2018": 1.7,
+     "2019": 1.5,
+     "2020": 1.4,
+     "2021": 1.4,
+     "2022": 1.6,
+     "2023": 1.7,
+     "2024": 1.9,
+     "2025": 1.9
+    }
+   },
+   "anno": "2025"
+  },
+  "spesa_sanita": {
+   "id": "spesa_sanita",
+   "titolo": "Spesa pubblica per la sanità (funzione COFOG 'salute')",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10a_exp",
+   "dataset_titolo": "General government expenditure by function (COFOG)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=TE&cofog99=GF07&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 7.0,
+     "2016": 6.8,
+     "2017": 6.8,
+     "2018": 6.7,
+     "2019": 6.7,
+     "2020": 7.8,
+     "2021": 7.4,
+     "2022": 6.9,
+     "2023": 6.5,
+     "2024": 6.6
+    },
+    "UE": {
+     "2015": 7.0,
+     "2016": 7.0,
+     "2017": 6.9,
+     "2018": 6.9,
+     "2019": 7.0,
+     "2020": 8.0,
+     "2021": 8.0,
+     "2022": 7.5,
+     "2023": 7.2,
+     "2024": 7.3
+    }
+   },
+   "anno": "2024"
+  },
+  "spesa_sanita_famiglie": {
+   "id": "spesa_sanita_famiglie",
+   "titolo": "Quota della spesa sanitaria pagata direttamente dalle famiglie",
+   "unita": "% della spesa sanitaria totale",
+   "dec": 1,
+   "nota": "Include ticket e spese private non rimborsate.",
+   "fonte": "Eurostat",
+   "dataset": "hlth_sha11_hf",
+   "dataset_titolo": "Health care expenditure by financing scheme",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&icha11_hf=HF3&unit=PC_CHE",
+   "aggiornato": "2026-11-04",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 23.8,
+     "2016": 23.69,
+     "2017": 24.13,
+     "2018": 23.97,
+     "2019": 23.87,
+     "2020": 21.48,
+     "2021": 22.81,
+     "2022": 23.32,
+     "2023": 23.7,
+     "2024": 22.98,
+     "2025": 22.28
+    },
+    "UE": {
+     "2015": 16.42,
+     "2016": 16.24,
+     "2017": 16.27,
+     "2018": 16.17,
+     "2019": 16.12,
+     "2020": 14.78,
+     "2021": 14.95,
+     "2022": 14.85,
+     "2023": 15.2,
+     "2024": 15.06
+    }
+   },
+   "anno": "2025"
+  },
+  "spesa_istruzione": {
+   "id": "spesa_istruzione",
+   "titolo": "Spesa pubblica per l'istruzione (funzione COFOG 'istruzione')",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10a_exp",
+   "dataset_titolo": "General government expenditure by function (COFOG)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=TE&cofog99=GF09&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 4.0,
+     "2016": 3.9,
+     "2017": 4.0,
+     "2018": 4.0,
+     "2019": 4.0,
+     "2020": 4.3,
+     "2021": 4.2,
+     "2022": 4.0,
+     "2023": 3.9,
+     "2024": 4.0
+    },
+    "UE": {
+     "2015": 4.7,
+     "2016": 4.7,
+     "2017": 4.6,
+     "2018": 4.6,
+     "2019": 4.6,
+     "2020": 4.9,
+     "2021": 4.7,
+     "2022": 4.6,
+     "2023": 4.7,
+     "2024": 4.7
+    }
+   },
+   "anno": "2024"
+  },
+  "spesa_vecchiaia": {
+   "id": "spesa_vecchiaia",
+   "titolo": "Spesa pubblica per la vecchiaia (pensioni e servizi, funzione COFOG)",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "gov_10a_exp",
+   "dataset_titolo": "General government expenditure by function (COFOG)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=TE&cofog99=GF1002&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 13.7,
+     "2016": 13.3,
+     "2017": 13.3,
+     "2018": 13.3,
+     "2019": 13.6,
+     "2020": 15.1,
+     "2021": 14.0,
+     "2022": 13.5,
+     "2023": 13.6,
+     "2024": 13.9
+    },
+    "UE": {
+     "2015": 10.5,
+     "2016": 10.5,
+     "2017": 10.4,
+     "2018": 10.3,
+     "2019": 10.4,
+     "2020": 11.2,
+     "2021": 10.6,
+     "2022": 10.3,
+     "2023": 10.4,
+     "2024": 10.6
+    }
+   },
+   "anno": "2024"
+  },
+  "spesa_difesa": {
+   "id": "spesa_difesa",
+   "titolo": "Spesa pubblica per la difesa (funzione COFOG 'difesa')",
+   "unita": "% del PIL",
+   "dec": 1,
+   "nota": "Definizione statistica Eurostat: più stretta di quella NATO.",
+   "fonte": "Eurostat",
+   "dataset": "gov_10a_exp",
+   "dataset_titolo": "General government expenditure by function (COFOG)",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&sector=S13&na_item=TE&cofog99=GF02&unit=PC_GDP",
+   "aggiornato": "2026-10-21",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 1.2,
+     "2016": 1.3,
+     "2017": 1.3,
+     "2018": 1.2,
+     "2019": 1.3,
+     "2020": 1.4,
+     "2021": 1.4,
+     "2022": 1.2,
+     "2023": 1.2,
+     "2024": 1.3
+    },
+    "UE": {
+     "2015": 1.2,
+     "2016": 1.2,
+     "2017": 1.2,
+     "2018": 1.2,
+     "2019": 1.2,
+     "2020": 1.3,
+     "2021": 1.3,
+     "2022": 1.3,
+     "2023": 1.3,
+     "2024": 1.5
+    }
+   },
+   "anno": "2024"
+  },
+  "rinnovabili": {
+   "id": "rinnovabili",
+   "titolo": "Quota di energia da fonti rinnovabili nei consumi finali lordi",
+   "unita": "% dei consumi",
+   "dec": 1,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "nrg_ind_ren",
+   "dataset_titolo": "Renewable energy share",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&nrg_bal=REN&unit=PC",
+   "aggiornato": "2026-12-02",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 17.525,
+     "2016": 17.415,
+     "2017": 18.267,
+     "2018": 17.796,
+     "2019": 18.181,
+     "2020": 20.359,
+     "2021": 18.888,
+     "2022": 18.826,
+     "2023": 19.179,
+     "2024": 19.385,
+     "2025": 20.5
+    },
+    "UE": {
+     "2015": 17.82,
+     "2016": 17.978,
+     "2017": 18.411,
+     "2018": 19.096,
+     "2019": 19.887,
+     "2020": 22.038,
+     "2021": 21.897,
+     "2022": 23.003,
+     "2023": 24.579,
+     "2024": 25.241,
+     "2025": 26.2
+    }
+   },
+   "anno": "2025"
+  },
+  "fertilita": {
+   "id": "fertilita",
+   "titolo": "Numero medio di figli per donna",
+   "unita": "figli per donna",
+   "dec": 2,
+   "nota": "",
+   "fonte": "Eurostat",
+   "dataset": "demo_find",
+   "dataset_titolo": "Fertility indicators",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_find?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&indic_de=TOTFERRT",
+   "aggiornato": "2026-11-26",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 1.36,
+     "2016": 1.36,
+     "2017": 1.34,
+     "2018": 1.31,
+     "2019": 1.27,
+     "2020": 1.24,
+     "2021": 1.25,
+     "2022": 1.24,
+     "2023": 1.21,
+     "2024": 1.18
+    },
+    "UE": {
+     "2015": 1.54,
+     "2016": 1.57,
+     "2017": 1.56,
+     "2018": 1.54,
+     "2019": 1.53,
+     "2020": 1.51,
+     "2021": 1.53
+    }
+   },
+   "anno": "2024"
+  },
+  "asilo": {
+   "id": "asilo",
+   "titolo": "Prime richieste di asilo",
+   "unita": "persone",
+   "dec": 0,
+   "nota": "Conta le richieste di protezione, non gli arrivi totali.",
+   "fonte": "Eurostat",
+   "dataset": "migr_asyappctza",
+   "dataset_titolo": "Asylum applicants by type, citizenship, age and sex - annual aggregated data",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_asyappctza?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&citizen=TOTAL&applicant=FRST&sex=T&age=TOTAL&unit=PER",
+   "aggiornato": "2026-09-03",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 82790,
+     "2016": 121185,
+     "2017": 126560,
+     "2018": 53440,
+     "2019": 35005,
+     "2020": 21340,
+     "2021": 45200,
+     "2022": 77200,
+     "2023": 130565,
+     "2024": 151120,
+     "2025": 128655
+    },
+    "UE": {
+     "2015": 1217185,
+     "2016": 1167075,
+     "2017": 620465,
+     "2018": 564905,
+     "2019": 629230,
+     "2020": 415475,
+     "2021": 536270,
+     "2022": 874035,
+     "2023": 1049905,
+     "2024": 912835,
+     "2025": 672350
+    }
+   },
+   "anno": "2025"
+  },
+  "stranieri_quota": {
+   "id": "stranieri_quota",
+   "titolo": "Residenti con cittadinanza straniera",
+   "unita": "% della popolazione",
+   "dec": 1,
+   "nota": "Calcolato come popolazione straniera e apolide / popolazione totale al 1 gennaio.",
+   "fonte": "Eurostat (calcolo Wikicrazia)",
+   "dataset": "migr_pop1ctz",
+   "dataset_titolo": "Population on 1 January by age group, sex and citizenship",
+   "link": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table?lang=it",
+   "api": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?format=JSON&lang=EN&sinceTimePeriod=2015&geo=IT&geo=EU27_2020&citizen=FOR_STLS&age=TOTAL&sex=T&unit=NR",
+   "aggiornato": "2026-11-26",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2015": 8.02,
+     "2016": 8.03,
+     "2017": 8.02,
+     "2018": 8.15,
+     "2019": 8.35,
+     "2020": 8.45,
+     "2021": 8.73,
+     "2022": 8.52,
+     "2023": 8.71,
+     "2024": 8.91,
+     "2025": 9.11
+    },
+    "UE": {
+     "2015": 6.67,
+     "2016": 7.02,
+     "2017": 7.25,
+     "2018": 7.55,
+     "2019": 7.84,
+     "2020": 8.15,
+     "2021": 8.32,
+     "2022": 8.48,
+     "2023": 9.15,
+     "2024": 9.64,
+     "2025": 10.03
+    }
+   },
+   "anno": "2025"
+  },
+  "spesa_difesa_nato": {
+   "id": "spesa_difesa_nato",
+   "titolo": "Spesa per la difesa secondo la definizione NATO",
+   "unita": "% del PIL reale",
+   "dec": 2,
+   "nota": "Stime NATO (2024 e 2025 sono stime). La definizione NATO include, per esempio, le pensioni dei militari: per questo è più alta del dato Eurostat.",
+   "fonte": "NATO, Defence Expenditure of NATO Countries (2014-2025), tabella 3",
+   "dataset": "",
+   "dataset_titolo": "Defence Expenditure of NATO Countries (2014-2025)",
+   "link": "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+   "api": "",
+   "aggiornato": "2025-08-28",
+   "scaricato": "2026-12-09",
+   "serie": {
+    "IT": {
+     "2014": 1.13,
+     "2015": 1.06,
+     "2016": 1.17,
+     "2017": 1.19,
+     "2018": 1.22,
+     "2019": 1.17,
+     "2020": 1.58,
+     "2021": 1.52,
+     "2022": 1.5,
+     "2023": 1.47,
+     "2024": 1.5,
+     "2025": 2.01
+    },
+    "UE": {}
+   },
+   "anno": "2025"
+  }
+ },
+ "documenti": [
+  {
+   "id": "cost11",
+   "titolo": "Costituzione, art. 11",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-11",
+   "tipo": "Legge",
+   "sintesi": "L'Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli e come mezzo di risoluzione delle controversie internazionali, e accetta limitazioni di sovranità per un ordinamento che assicuri pace e giustizia tra le nazioni."
+  },
+  {
+   "id": "cost32",
+   "titolo": "Costituzione, art. 32",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii/articolo-32",
+   "tipo": "Legge",
+   "sintesi": "La Repubblica tutela la salute come diritto fondamentale dell'individuo e interesse della collettività e garantisce cure gratuite agli indigenti."
+  },
+  {
+   "id": "cost36",
+   "titolo": "Costituzione, art. 36",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-iii/articolo-36",
+   "tipo": "Legge",
+   "sintesi": "Il lavoratore ha diritto a una retribuzione proporzionata alla quantità e qualità del lavoro e comunque sufficiente ad assicurare a sé e alla famiglia un'esistenza libera e dignitosa. La norma non indica una cifra: la determinazione concreta è lasciata alla legislazione ordinaria."
+  },
+  {
+   "id": "cost81",
+   "titolo": "Legge costituzionale 20 aprile 2012, n. 1 (nuovo art. 81 Cost.)",
+   "ente": "Normattiva",
+   "url": "https://www.normattiva.it/eli/id/2012/04/23/012G0064/ORIGINAL",
+   "tipo": "Legge",
+   "sintesi": "Introduce in Costituzione il principio dell'equilibrio tra entrate e spese del bilancio dello Stato, tenendo conto delle fasi avverse e favorevoli del ciclo economico. In vigore dall'8 maggio 2012."
+  },
+  {
+   "id": "dir2041",
+   "titolo": "Direttiva (UE) 2022/2041 sui salari minimi adeguati",
+   "ente": "Parlamento europeo e Consiglio, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/dir/2022/2041/oj",
+   "tipo": "Legge",
+   "sintesi": "Crea un quadro per salari minimi adeguati e per la contrattazione collettiva. Non obbliga gli Stati dove i salari sono fissati solo da contratti collettivi a introdurre un minimo legale (art. 1, par. 4). Se la copertura della contrattazione è sotto l'80% serve un piano d'azione per aumentarla (art. 4, par. 2)."
+  },
+  {
+   "id": "cgue_c1923",
+   "titolo": "Corte di giustizia UE, causa C-19/23 (Danimarca/Parlamento e Consiglio)",
+   "ente": "Corte di giustizia dell'Unione europea",
+   "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-11/cp250136it.pdf",
+   "tipo": "Sentenza",
+   "sintesi": "L'11 novembre 2025 la Corte ha confermato la validità di gran parte della direttiva sui salari minimi e ha annullato due disposizioni, tra cui quella che elencava i criteri per fissare i minimi legali. La Danimarca chiedeva l'annullamento dell'intera direttiva."
+  },
+  {
+   "id": "eurostat_mw",
+   "titolo": "Eurostat, minimi salariali mensili (earn_mw_cur)",
+   "ente": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table?lang=it",
+   "tipo": "Dati",
+   "sintesi": "Il dataset elenca i salari minimi legali dei paesi UE che li prevedono (per esempio la Germania). Nella versione aggiornata al 31 luglio 2026 non contiene valori per l'Italia, che non ha un minimo fissato per legge."
+  },
+  {
+   "id": "adi",
+   "titolo": "Decreto-legge 4 maggio 2023, n. 48 (Assegno di inclusione)",
+   "ente": "Normattiva",
+   "url": "https://www.normattiva.it/eli/id/2023/05/04/23G00057/CONSOLIDATED",
+   "tipo": "Legge",
+   "sintesi": "Istituisce dal 1° gennaio 2024 l'Assegno di inclusione come misura nazionale contro la povertà e l'esclusione sociale, al posto del Reddito di cittadinanza. È destinato a nuclei con almeno un minore, una persona con disabilità, un over 60 o in condizioni di svantaggio; per gli altri adulti occupabili esiste il Supporto per la formazione e il lavoro."
+  },
+  {
+   "id": "reg2024_1263",
+   "titolo": "Regolamento (UE) 2024/1263 (riforma del Patto di stabilità e crescita)",
+   "ente": "Parlamento europeo e Consiglio, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "tipo": "Legge",
+   "sintesi": "È il 'braccio preventivo' della riforma delle regole di bilancio UE, in vigore dal 30 aprile 2024: ogni paese segue un percorso pluriennale di spesa netta. Il testo afferma anche che serve un livello adeguato di investimenti pubblici."
+  },
+  {
+   "id": "nato_aja",
+   "titolo": "Dichiarazione del vertice NATO dell'Aia, 25 giugno 2025",
+   "ente": "NATO",
+   "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+   "tipo": "Accordo",
+   "sintesi": "Gli alleati si impegnano a investire il 5% del PIL l'anno in difesa e sicurezza entro il 2035: almeno il 3,5% per le esigenze 'core' di difesa e fino all'1,5% per spese collegate (infrastrutture, cybersicurezza, resilienza, base industriale)."
+  },
+  {
+   "id": "nato_spesa",
+   "titolo": "NATO, Defence Expenditure of NATO Countries (2014-2025)",
+   "ente": "NATO",
+   "url": "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+   "tipo": "Dati",
+   "sintesi": "Stima per l'Italia: 1,13% del PIL nel 2014 e 2,01% nel 2025. La definizione NATO è diversa da quelle nazionali ed Eurostat (include per esempio le pensioni dei militari), quindi le cifre possono divergere molto da quelle dei bilanci."
+  },
+  {
+   "id": "pniec2024",
+   "titolo": "PNIEC 2024: aggiornamento del Piano nazionale integrato energia e clima",
+   "ente": "Camera dei deputati (dossier)",
+   "url": "https://documenti.camera.it/leg19/dossier/pdf/PP003AP.pdf",
+   "tipo": "Piano",
+   "sintesi": "Il piano aggiornato è stato inviato alla Commissione europea il 1° luglio 2024 e fissa per l'Italia l'obiettivo del 39,4% di rinnovabili nei consumi finali lordi di energia al 2030."
+  },
+  {
+   "id": "patto_ue",
+   "titolo": "Patto UE sulla migrazione e l'asilo",
+   "ente": "Consiglio dell'Unione europea",
+   "url": "https://www.consilium.europa.eu/it/policies/eu-pact-migration-asylum/",
+   "tipo": "Legge",
+   "sintesi": "Pacchetto di norme adottato dal Consiglio il 14 maggio 2024, applicabile dal 12 giugno 2026: controlli alle frontiere, procedure di asilo comuni, rimpatri e un meccanismo di solidarietà tra Stati membri."
+  },
+  {
+   "id": "flussi",
+   "titolo": "Decreto flussi 2026-2028 (DPCM 2 ottobre 2025)",
+   "ente": "Ministero del Lavoro e delle Politiche sociali",
+   "url": "https://lavoro.gov.it/priorita/pagine/flussi-2026-2028-pubblicato-il-decreto-da-oltre-497mila-ingressi",
+   "tipo": "Legge",
+   "sintesi": "Programma l'ingresso regolare di 497.550 lavoratori di paesi terzi nel triennio: 164.850 nel 2026, 165.850 nel 2027 e 166.850 nel 2028, per lavoro subordinato stagionale e non stagionale e per lavoro autonomo."
+  },
+  {
+   "id": "sipri_sole",
+   "titolo": "SIPRI e NATO: stime diverse sulla spesa militare italiana 2025",
+   "ente": "Il Sole 24 Ore",
+   "url": "https://en.ilsole24ore.com/art/in-2025-military-expenditure-in-italy-grows-20-per-cent-but-is-below-2-per-cent-gdp-AIurgqkC",
+   "tipo": "Articolo",
+   "sintesi": "L'articolo riferisce che per il 2025 lo SIPRI stima una crescita della spesa militare italiana di circa il 20%, ma sotto il 2% del PIL, e segnala divergenze significative tra le cifre SIPRI e quelle NATO."
+  }
+ ],
+ "dossier": [
+  {
+   "id": "salari-lavoro",
+   "titolo": "Salari e lavoro",
+   "domanda": "L'Italia dovrebbe introdurre un salario minimo fissato per legge?",
+   "parole": [
+    "salario minimo",
+    "stipendi",
+    "stipendio",
+    "salari",
+    "9 euro",
+    "contrattazione",
+    "contratti collettivi",
+    "lavoro povero",
+    "occupazione",
+    "disoccupazione",
+    "neet",
+    "lavoro",
+    "ccnl"
+   ],
+   "indicatori": [
+    "salario_netto_pps",
+    "occupazione",
+    "disoccupazione_giovani",
+    "neet",
+    "laureati"
+   ],
+   "documenti": [
+    "cost36",
+    "dir2041",
+    "cgue_c1923",
+    "eurostat_mw"
+   ],
+   "contesto": [
+    "L'Italia non ha un salario minimo fissato per legge: i minimi sono quelli dei contratti collettivi nazionali.",
+    "Il tasso di occupazione 20-64 anni è 67,6% contro 76,1% nella media UE (2025); nel 2019 era 63,5% contro 72,7%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Serve un minimo di legge",
+     "sintesi": "Una soglia uguale per tutti renderebbe verificabile il principio costituzionale della retribuzione sufficiente.",
+     "argomenti": [
+      {
+       "t": "Un minimo legale darebbe una soglia uniforme e controllabile: l'art. 36 della Costituzione chiede una retribuzione sufficiente a un'esistenza dignitosa, ma non indica una cifra.",
+       "tipo": "lettura",
+       "doc": [
+        "cost36"
+       ]
+      },
+      {
+       "t": "Il salario netto di un lavoratore single con il salario medio, a parità di potere d'acquisto, è 28.496 euro in Italia contro 29.350 nella media UE (2025): resta sotto la media.",
+       "tipo": "fatto",
+       "dati": [
+        "salario_netto_pps"
+       ],
+       "ctrl": [
+        "v('salario_netto_pps','IT')<v('salario_netto_pps','UE')"
+       ]
+      },
+      {
+       "t": "A livello europeo esiste una direttiva sui salari minimi adeguati, che la Corte di giustizia ha confermato in gran parte l'11 novembre 2025: chi sostiene il minimo legale la indica come un quadro di riferimento già disponibile.",
+       "tipo": "fatto",
+       "doc": [
+        "dir2041",
+        "cgue_c1923"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Meglio rafforzare i contratti collettivi",
+     "sintesi": "I minimi li fissano già i contratti nazionali: il lavoro da fare è farli rispettare e rinnovare.",
+     "argomenti": [
+      {
+       "t": "La direttiva europea non obbliga a introdurre un minimo legale dove i salari sono fissati solo da contratti collettivi; chiede un piano d'azione solo se la copertura contrattuale è sotto l'80%.",
+       "tipo": "fatto",
+       "doc": [
+        "dir2041"
+       ]
+      },
+      {
+       "t": "La distanza dalla media UE si è ridotta: lo stesso salario netto era 21.156 euro in Italia contro 23.152 nella media UE nel 2019, mentre nel 2025 è 28.496 contro 29.350.",
+       "tipo": "fatto",
+       "dati": [
+        "salario_netto_pps"
+       ],
+       "ctrl": [
+        "v('salario_netto_pps','UE')-v('salario_netto_pps','IT')<v('salario_netto_pps','UE','2019')-v('salario_netto_pps','IT','2019')"
+       ]
+      },
+      {
+       "t": "Un minimo di legge, sostiene questa lettura, rischia di diventare il livello di riferimento al posto di contratti più favorevoli. Il nodo sarebbe anche l'occupazione: 67,6% contro 76,1% nell'UE e 13,3% di giovani NEET contro 11,0%.",
+       "tipo": "lettura",
+       "dati": [
+        "occupazione",
+        "neet"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Il dato sul salario netto riguarda un caso tipo (persona sola, senza figli, salario medio) e deriva da simulazioni fiscali: non misura i lavoratori con le paghe più basse.",
+    "Nell'archivio non ci sono i minimi tabellari dei singoli contratti né la quota di lavoratori coperti da un contratto: servono dati CNEL e INPS.",
+    "I dati a parità di potere d'acquisto confrontano i paesi, non le differenze di prezzi tra città italiane."
+   ]
+  },
+  {
+   "id": "poverta",
+   "titolo": "Povertà",
+   "domanda": "Le misure contro la povertà sono adeguate?",
+   "parole": [
+    "povertà",
+    "poveri",
+    "reddito di cittadinanza",
+    "assegno di inclusione",
+    "adi",
+    "isee",
+    "esclusione sociale",
+    "sussidio",
+    "bonus",
+    "disuguaglianza"
+   ],
+   "indicatori": [
+    "arope",
+    "rischio_poverta",
+    "casa_sovraccarico_poveri",
+    "disoccupazione"
+   ],
+   "documenti": [
+    "adi"
+   ],
+   "contesto": [
+    "Dal 1° gennaio 2024 il Reddito di cittadinanza è stato sostituito dall'Assegno di inclusione e dal Supporto per la formazione e il lavoro."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Il sostegno è insufficiente o troppo selettivo",
+     "sintesi": "La povertà resta sopra la media europea e la misura attuale esclude alcune famiglie.",
+     "argomenti": [
+      {
+       "t": "Il 22,6% degli italiani è a rischio di povertà o esclusione sociale contro il 20,9% nell'UE (2025); il rischio di povertà, calcolato al 60% del reddito mediano, è 18,6% contro 16,3%.",
+       "tipo": "fatto",
+       "dati": [
+        "arope",
+        "rischio_poverta"
+       ],
+       "ctrl": [
+        "v('arope','IT')>v('arope','UE')",
+        "v('rischio_poverta','IT')>v('rischio_poverta','UE')"
+       ]
+      },
+      {
+       "t": "L'Assegno di inclusione è riservato a nuclei con almeno un minore, una persona con disabilità, un over 60 o in condizione di svantaggio: chi lo critica sostiene che lasci scoperti adulti poveri in età di lavoro.",
+       "tipo": "lettura",
+       "doc": [
+        "adi"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà, il 21,7% spende oltre il 40% del reddito per la casa (2025): per chi è povero la casa pesa molto.",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Meglio misure mirate e legate al lavoro",
+     "sintesi": "Il rischio povertà scende e la strada è il lavoro, con aiuti concentrati su chi non può lavorare.",
+     "argomenti": [
+      {
+       "t": "Gli indicatori sono in miglioramento: persone a rischio di povertà o esclusione 24,6% nel 2019 e 22,6% nel 2025; disoccupazione dal 9,9% al 6,1%.",
+       "tipo": "fatto",
+       "dati": [
+        "arope",
+        "disoccupazione"
+       ],
+       "ctrl": [
+        "v('arope','IT')<v('arope','IT','2019')",
+        "v('disoccupazione','IT')<v('disoccupazione','IT','2019')"
+       ]
+      },
+      {
+       "t": "La nuova disciplina separa chi può lavorare da chi non può: per i primi il Supporto per la formazione e il lavoro, per i nuclei con minori, disabili o over 60 l'Assegno di inclusione. Chi la sostiene ritiene che gli aiuti vadano concentrati dove il lavoro non è un'opzione.",
+       "tipo": "lettura",
+       "doc": [
+        "adi"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà la quota che spende oltre il 40% del reddito per la casa è 21,7% in Italia contro 29,0% nell'UE (2025), meno della media europea.",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ],
+       "ctrl": [
+        "v('casa_sovraccarico_poveri','IT')<v('casa_sovraccarico_poveri','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Gli indicatori Eurostat vengono da un'indagine campionaria sui redditi (EU-SILC) e possono variare molto da un anno all'altro: il dato sulla casa per i più poveri, per esempio, è molto cambiato dal 2019.",
+    "Nell'archivio non ci sono i dati INPS sul numero di beneficiari dell'Assegno di inclusione né il confronto con il Reddito di cittadinanza.",
+    "Il rischio di povertà è un indicatore relativo (rispetto al reddito mediano del paese): non misura la povertà assoluta."
+   ]
+  },
+  {
+   "id": "debito",
+   "titolo": "Debito e conti pubblici",
+   "domanda": "Il debito pubblico è un vincolo da rispettare o si può spendere di più per crescere?",
+   "parole": [
+    "debito",
+    "debito pubblico",
+    "deficit",
+    "patto di stabilità",
+    "interessi",
+    "spread",
+    "austerità",
+    "conti pubblici",
+    "manovra",
+    "bilancio",
+    "pareggio di bilancio",
+    "tasse"
+   ],
+   "indicatori": [
+    "debito",
+    "deficit",
+    "interessi",
+    "spesa_vecchiaia"
+   ],
+   "documenti": [
+    "cost81",
+    "reg2024_1263"
+   ],
+   "contesto": [
+    "Il debito pubblico lordo è 136,7% del PIL contro 81,5% nella media UE (2025). Il saldo di bilancio è -3,1% del PIL (negativo = deficit) contro -3,1% nella media UE."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Ridurre il debito è una priorità",
+     "sintesi": "Gli interessi sottraggono risorse ai servizi e la Costituzione chiede equilibrio di bilancio.",
+     "argomenti": [
+      {
+       "t": "L'Italia spende per interessi il 3,8% del PIL contro 1,9% nella media UE (2025): sono risorse che non vanno a servizi o investimenti.",
+       "tipo": "fatto",
+       "dati": [
+        "interessi"
+       ],
+       "ctrl": [
+        "v('interessi','IT')>v('interessi','UE')"
+       ]
+      },
+      {
+       "t": "L'art. 81 della Costituzione, nella versione del 2012, impone allo Stato di assicurare l'equilibrio tra entrate e spese tenendo conto del ciclo economico.",
+       "tipo": "fatto",
+       "doc": [
+        "cost81"
+       ]
+      },
+      {
+       "t": "Con un debito molto sopra la media UE, sostiene questa lettura, un'espansione della spesa espone il paese a tassi più alti e a minore autonomia nelle scelte future.",
+       "tipo": "lettura",
+       "dati": [
+        "debito"
+       ],
+       "ctrl": [
+        "v('debito','IT')>v('debito','UE')"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Servono più investimenti per crescere",
+     "sintesi": "Il debito scende con la crescita, non con i tagli, e le regole europee riconoscono il ruolo degli investimenti.",
+     "argomenti": [
+      {
+       "t": "Il saldo di bilancio è migliorato: -8,1% del PIL nel 2022, -3,1% nel 2025. Il debito, però, è risalito: 134,0% nel 2023 e 136,7% nel 2025.",
+       "tipo": "fatto",
+       "dati": [
+        "deficit",
+        "debito"
+       ],
+       "ctrl": [
+        "v('deficit','IT','2022')<v('deficit','IT')",
+        "v('debito','IT')>v('debito','IT','2023')"
+       ]
+      },
+      {
+       "t": "Il regolamento europeo del 2024 sulle regole di bilancio afferma che serve un livello adeguato di investimenti pubblici, accanto a percorsi pluriennali di spesa netta.",
+       "tipo": "fatto",
+       "doc": [
+        "reg2024_1263"
+       ]
+      },
+      {
+       "t": "La spesa pubblica per la vecchiaia è 13,9% del PIL contro 10,6% nell'UE (2024): chi sostiene questa posizione ne deduce che il bilancio ha poco margine per investimenti, a meno che cresca il PIL.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_vecchiaia"
+       ],
+       "ctrl": [
+        "v('spesa_vecchiaia','IT')>v('spesa_vecchiaia','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Il rapporto debito/PIL dipende anche dalla crescita del PIL e dall'inflazione, non solo dai saldi di bilancio.",
+    "I dati sono nella definizione di Maastricht usata da Eurostat; la spesa per interessi e le previsioni future non sono confrontabili con le stime del governo senza controllare le definizioni.",
+    "Nell'archivio non ci sono le previsioni su crescita e tassi, che sono decisive per giudicare la sostenibilità."
+   ]
+  },
+  {
+   "id": "sanita",
+   "titolo": "Sanità pubblica",
+   "domanda": "La sanità pubblica è sotto-finanziata o il problema è come si spende?",
+   "parole": [
+    "sanità",
+    "sanitaria",
+    "ssn",
+    "ospedali",
+    "liste d'attesa",
+    "medici",
+    "infermieri",
+    "pronto soccorso",
+    "sanità privata",
+    "ticket",
+    "tagli alla sanità"
+   ],
+   "indicatori": [
+    "spesa_sanita",
+    "spesa_sanita_famiglie",
+    "interessi",
+    "spesa_vecchiaia"
+   ],
+   "documenti": [
+    "cost32"
+   ],
+   "contesto": [
+    "La spesa pubblica per la sanità è 6,6% del PIL contro 7,3% nella media UE (2024); nel 2019 era 6,7% contro 7,0%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Servono più risorse al servizio pubblico",
+     "sintesi": "La spesa pubblica è sotto la media UE e le famiglie pagano di tasca propria più che altrove.",
+     "argomenti": [
+      {
+       "t": "La spesa pubblica per la sanità è 6,6% del PIL contro 7,3% nell'UE (2024).",
+       "tipo": "fatto",
+       "dati": [
+        "spesa_sanita"
+       ],
+       "ctrl": [
+        "v('spesa_sanita','IT')<v('spesa_sanita','UE')"
+       ]
+      },
+      {
+       "t": "Le famiglie pagano direttamente il 23,0% della spesa sanitaria totale in Italia contro 15,1% nell'UE (2024): chi chiede più fondi vede in questo il segno di un servizio che non copre tutto.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_sanita_famiglie"
+       ],
+       "ctrl": [
+        "v('spesa_sanita_famiglie','IT','2024')>v('spesa_sanita_famiglie','UE','2024')"
+       ]
+      },
+      {
+       "t": "L'art. 32 della Costituzione tutela la salute come diritto fondamentale dell'individuo e interesse della collettività.",
+       "tipo": "fatto",
+       "doc": [
+        "cost32"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Prima conta come e dove si spende",
+     "sintesi": "Le risorse sono limitate: interessi e pensioni pesano sul bilancio e l'efficienza conta quanto l'importo.",
+     "argomenti": [
+      {
+       "t": "Il bilancio pubblico ha altre voci pesanti: gli interessi sul debito valgono 3,8% del PIL nel 2025 (UE 1,9%) e la spesa per la vecchiaia 13,9% nel 2024 (UE 10,6%).",
+       "tipo": "fatto",
+       "dati": [
+        "interessi",
+        "spesa_vecchiaia"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ricorda che la spesa in percentuale del PIL dipende anche dalla crescita del PIL, e che i risultati dipendono dall'organizzazione dei servizi e delle liste d'attesa, non solo dai fondi.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La sanità è gestita dalle Regioni: la media nazionale nasconde differenze forti tra territori che nell'archivio non compaiono.",
+    "La spesa in rapporto al PIL non misura la qualità dei servizi né i tempi di attesa; servono dati AGENAS e Ministero della Salute.",
+    "La definizione COFOG 'salute' (spesa pubblica) è diversa dalla spesa sanitaria totale: la quota pagata dalle famiglie viene da un'altra fonte (sistema dei conti della salute)."
+   ]
+  },
+  {
+   "id": "difesa",
+   "titolo": "Spesa per la difesa",
+   "domanda": "L'Italia deve aumentare la spesa per la difesa fino al 3,5% o al 5% del PIL?",
+   "parole": [
+    "difesa",
+    "spesa militare",
+    "nato",
+    "armi",
+    "riarmo",
+    "guerra",
+    "ucraina",
+    "5%",
+    "3,5%",
+    "esercito",
+    "pace"
+   ],
+   "indicatori": [
+    "spesa_difesa",
+    "spesa_difesa_nato",
+    "spesa_sanita",
+    "interessi"
+   ],
+   "documenti": [
+    "nato_aja",
+    "nato_spesa",
+    "cost11",
+    "sipri_sole"
+   ],
+   "contesto": [
+    "Secondo la definizione NATO la spesa italiana è stimata a 2,01% del PIL nel 2025 (era 1,13% nel 2014); secondo la definizione Eurostat è 1,3% nel 2024. Le due cifre non sono confrontabili perché contano voci diverse."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Sì, per rispettare gli impegni e per la sicurezza",
+     "sintesi": "L'Italia ha firmato l'impegno NATO e la sicurezza europea richiede più investimenti.",
+     "argomenti": [
+      {
+       "t": "Al vertice dell'Aia del 25 giugno 2025 gli alleati si sono impegnati a investire il 5% del PIL entro il 2035, di cui almeno il 3,5% in spesa di difesa 'core' e fino all'1,5% in spese collegate.",
+       "tipo": "fatto",
+       "doc": [
+        "nato_aja"
+       ]
+      },
+      {
+       "t": "La spesa italiana, nella definizione NATO, è passata da 1,13% a 2,01% del PIL tra il 2014 e il 2025: chi sostiene questa posizione la legge come un percorso già avviato, da proseguire.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_difesa_nato"
+       ],
+       "doc": [
+        "nato_spesa"
+       ],
+       "ctrl": [
+        "v('spesa_difesa_nato','IT')>v('spesa_difesa_nato','IT','2014')"
+       ]
+      },
+      {
+       "t": "Con una spesa Eurostat per la difesa di 1,3% del PIL contro 1,5% nell'UE (2024), sostengono i favorevoli, l'Italia parte da un livello basso rispetto ai partner europei.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_difesa"
+       ],
+       "ctrl": [
+        "v('spesa_difesa','IT')<v('spesa_difesa','UE')"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "No, ci sono priorità più urgenti",
+     "sintesi": "Servono scuola e sanità prima delle armi, e i conti pubblici non reggono un aumento così grande.",
+     "argomenti": [
+      {
+       "t": "L'art. 11 della Costituzione ripudia la guerra come strumento di offesa e come mezzo di risoluzione delle controversie: chi si oppone lo richiama per chiedere che la sicurezza passi da diplomazia e cooperazione.",
+       "tipo": "lettura",
+       "doc": [
+        "cost11"
+       ]
+      },
+      {
+       "t": "Spendere di più per la difesa riduce lo spazio per altre voci: la sanità pubblica vale 6,6% del PIL nel 2024 e gli interessi sul debito 3,8% nel 2025 (UE 1,9%).",
+       "tipo": "fatto",
+       "dati": [
+        "spesa_sanita",
+        "interessi"
+       ]
+      },
+      {
+       "t": "Le stime sulla spesa italiana non coincidono: lo SIPRI e la NATO danno cifre diverse per il 2025, e lo SIPRI la colloca sotto il 2% del PIL.",
+       "tipo": "fatto",
+       "doc": [
+        "sipri_sole"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La stessa spesa ha tre misure diverse (NATO, Eurostat, SIPRI): prima di discutere una cifra bisogna sapere quale definizione si usa.",
+    "Il 5% dell'Aia è un impegno politico per il 2035 che comprende anche spese per infrastrutture e cybersicurezza: non equivale al 5% di spesa per armi.",
+    "Nell'archivio non ci sono i costi stimati dell'aumento né il confronto con la spesa degli altri paesi UE nella definizione NATO."
+   ]
+  },
+  {
+   "id": "casa",
+   "titolo": "Casa e affitti",
+   "domanda": "In Italia c'è un'emergenza abitativa?",
+   "parole": [
+    "casa",
+    "affitti",
+    "affitto",
+    "mutuo",
+    "prezzi delle case",
+    "emergenza abitativa",
+    "alloggi",
+    "studenti",
+    "case popolari",
+    "edilizia",
+    "canone"
+   ],
+   "indicatori": [
+    "prezzi_case",
+    "affitti",
+    "casa_sovraccarico",
+    "casa_sovraccarico_poveri",
+    "proprietari"
+   ],
+   "documenti": [],
+   "contesto": [
+    "Il 77,1% degli italiani vive in una casa di proprietà contro 68,5% nella media UE (2025)."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Sì, per chi non ha casa di proprietà il problema è serio",
+     "sintesi": "Gli affitti crescono e per chi è povero la casa assorbe una quota grande del reddito.",
+     "argomenti": [
+      {
+       "t": "L'indice dei prezzi degli affitti (2015 = 100) è passato da 101,1 nel 2019 a 112,6 nel 2025.",
+       "tipo": "fatto",
+       "dati": [
+        "affitti"
+       ],
+       "ctrl": [
+        "v('affitti','IT')>v('affitti','IT','2019')"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà, il 21,7% spende oltre il 40% del reddito per la casa (2025).",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione osserva che le medie nazionali nascondono le grandi città e le aree universitarie, dove gli affitti pesano di più e dove vivono molti studenti e lavoratori giovani in affitto.",
+       "tipo": "lettura"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "No, non come altrove in Europa",
+     "sintesi": "I prezzi sono cresciuti meno e il peso dei costi abitativi è inferiore alla media UE.",
+     "argomenti": [
+      {
+       "t": "L'indice dei prezzi delle abitazioni (2015 = 100) è 116,2 in Italia contro 161,9 nella media UE (2025): in Italia i prezzi sono saliti molto meno.",
+       "tipo": "fatto",
+       "dati": [
+        "prezzi_case"
+       ],
+       "ctrl": [
+        "v('prezzi_case','IT')<v('prezzi_case','UE')"
+       ]
+      },
+      {
+       "t": "Le persone che spendono oltre il 40% del reddito per la casa sono il 5,0% in Italia contro 7,6% nell'UE (2025).",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico"
+       ],
+       "ctrl": [
+        "v('casa_sovraccarico','IT')<v('casa_sovraccarico','UE')"
+       ]
+      },
+      {
+       "t": "Gli affitti sono cresciuti meno che nella media europea: indice 112,6 contro 120,5 nel 2025 (2015 = 100).",
+       "tipo": "fatto",
+       "dati": [
+        "affitti"
+       ],
+       "ctrl": [
+        "v('affitti','IT')<v('affitti','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Sono medie nazionali: non dicono nulla sulle differenze tra Milano, Roma o i piccoli comuni, né sulla disponibilità di alloggi in affitto.",
+    "L'indicatore dei costi abitativi misura il peso sul reddito, non quante persone non trovano casa: nell'archivio non ci sono dati sugli sfratti o sulle liste per le case popolari.",
+    "Gli affitti effettivi nell'indice dei prezzi al consumo non coincidono con i canoni richiesti sul mercato per i nuovi contratti."
+   ]
+  },
+  {
+   "id": "energia",
+   "titolo": "Energia e clima",
+   "domanda": "Come raggiungere gli obiettivi energetici: più rinnovabili o anche altre fonti?",
+   "parole": [
+    "energia",
+    "rinnovabili",
+    "nucleare",
+    "gas",
+    "bollette",
+    "fotovoltaico",
+    "eolico",
+    "clima",
+    "pniec",
+    "transizione ecologica",
+    "emissioni"
+   ],
+   "indicatori": [
+    "rinnovabili"
+   ],
+   "documenti": [
+    "pniec2024"
+   ],
+   "contesto": [
+    "La quota di energia da fonti rinnovabili nei consumi finali lordi è 20,5% in Italia contro 26,2% nella media UE (2025). L'obiettivo italiano al 2030 è 39,4%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Accelerare sulle rinnovabili",
+     "sintesi": "Il ritardo rispetto all'obiettivo 2030 si colma con più impianti e autorizzazioni più rapide.",
+     "argomenti": [
+      {
+       "t": "Nel 2025 la quota di rinnovabili è 20,5%, contro un obiettivo italiano del 39,4% al 2030: mancano 18,9 punti percentuali, quindi servono ritmi di crescita più alti di quelli attuali.",
+       "tipo": "fatto",
+       "dati": [
+        "rinnovabili"
+       ],
+       "doc": [
+        "pniec2024"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')<39.4"
+       ]
+      },
+      {
+       "t": "La media UE è 26,2%: l'Italia è sotto, dopo essere stata oltre il 20% nel 2020 (20,4%).",
+       "tipo": "fatto",
+       "dati": [
+        "rinnovabili"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')<v('rinnovabili','UE')"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ritiene che il vantaggio delle rinnovabili sia ridurre la dipendenza dall'estero e che il ritardo dipenda soprattutto da tempi di autorizzazione e reti elettriche.",
+       "tipo": "lettura"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Servono anche altre fonti, a partire da una scelta sul nucleare",
+     "sintesi": "Con il ritmo osservato l'obiettivo è lontano: servono fonti programmabili e sicurezza degli approvvigionamenti.",
+     "argomenti": [
+      {
+       "t": "Dal 2019 la quota italiana è passata da 18,2% a 20,5% (2025), mentre l'obiettivo per il 2030 è 39,4%: chi sostiene questa posizione ritiene che il ritmo osservato non basti da solo.",
+       "tipo": "lettura",
+       "dati": [
+        "rinnovabili"
+       ],
+       "doc": [
+        "pniec2024"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')>v('rinnovabili','IT','2019')",
+        "v('rinnovabili','IT')<39.4"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione chiede neutralità tecnologica: le rinnovabili sole, sostiene, non bastano a garantire energia continua e prezzi stabili, quindi servono anche gas e nucleare nel mix.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La quota di rinnovabili misura i consumi finali di tutte le forme di energia (elettricità, calore, trasporti), non solo l'elettricità, dove la quota è molto più alta.",
+    "Nell'archivio non ci sono i costi di produzione, le emissioni né i tempi di costruzione delle diverse fonti.",
+    "Le posizioni sul nucleare non hanno dati nell'archivio: possono essere verificate solo con fonti tecniche specifiche (ENEA, Terna, IEA)."
+   ]
+  },
+  {
+   "id": "immigrazione",
+   "titolo": "Immigrazione e demografia",
+   "domanda": "Come rispondere al calo delle nascite e all'immigrazione?",
+   "parole": [
+    "immigrazione",
+    "immigrati",
+    "migranti",
+    "asilo",
+    "sbarchi",
+    "flussi",
+    "decreto flussi",
+    "natalità",
+    "denatalità",
+    "demografia",
+    "rimpatri",
+    "integrazione",
+    "cittadinanza"
+   ],
+   "indicatori": [
+    "fertilita",
+    "stranieri_quota",
+    "asilo",
+    "occupazione"
+   ],
+   "documenti": [
+    "flussi",
+    "patto_ue"
+   ],
+   "contesto": [
+    "Il numero medio di figli per donna è sceso da 1,27 nel 2019 a 1,18 nel 2024. I residenti con cittadinanza straniera sono il 9,1% della popolazione (2025), contro 10,0% nella media UE."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Più canali regolari e integrazione",
+     "sintesi": "Il calo demografico e la carenza di lavoratori rendono necessari ingressi regolari e inclusione.",
+     "argomenti": [
+      {
+       "t": "Il decreto flussi 2026-2028 programma 497.550 ingressi regolari di lavoratori (164.850 nel 2026): chi sostiene questa posizione lo cita come riconoscimento che il lavoro straniero serve al mercato del lavoro.",
+       "tipo": "fatto",
+       "doc": [
+        "flussi"
+       ]
+      },
+      {
+       "t": "La fecondità è 1,18 figli per donna (2024), in calo dal 1,27 del 2019: senza ingressi la popolazione in età di lavoro si riduce.",
+       "tipo": "lettura",
+       "dati": [
+        "fertilita"
+       ],
+       "ctrl": [
+        "v('fertilita','IT')<v('fertilita','IT','2019')"
+       ]
+      },
+      {
+       "t": "Il tasso di occupazione italiano è 67,6% contro 76,1% nell'UE (2025): per questa lettura la priorità è anche far lavorare chi è già presente, comprese le persone straniere.",
+       "tipo": "lettura",
+       "dati": [
+        "occupazione"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Più controllo degli ingressi irregolari",
+     "sintesi": "Le richieste di asilo sono cresciute e servono controlli, rimpatri e regole europee comuni.",
+     "argomenti": [
+      {
+       "t": "Le prime richieste di asilo in Italia sono passate da 21.340 nel 2020 a 128.655 nel 2025.",
+       "tipo": "fatto",
+       "dati": [
+        "asilo"
+       ],
+       "ctrl": [
+        "v('asilo','IT')>v('asilo','IT','2020')"
+       ]
+      },
+      {
+       "t": "Il Patto UE sulla migrazione e l'asilo, applicabile dal 12 giugno 2026, introduce controlli alle frontiere, procedure comuni e rimpatri: chi sostiene il controllo degli ingressi lo indica come lo strumento per gestire i flussi.",
+       "tipo": "fatto",
+       "doc": [
+        "patto_ue"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ritiene che gli ingressi vadano legati alla capacità di accoglienza e di integrazione, e che i flussi regolari debbano sostituire quelli irregolari, non sommarsi.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Le richieste di asilo non coincidono con gli arrivi, né con le persone che restano in Italia: nell'archivio non ci sono i dati del Ministero dell'Interno sugli sbarchi.",
+    "La quota di stranieri residenti dell'UE include cittadini UE che vivono in un altro paese UE.",
+    "Nell'archivio non ci sono dati su costi dell'accoglienza, contributi fiscali e previdenziali o esiti dell'integrazione: sono i punti su cui le due posizioni divergono di più."
+   ]
+  }
+ ]
+}

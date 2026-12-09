@@ -1,0 +1,14 @@
+# Wikicrazia
+- [ ] Nuova grafica e navigazione mobile/desktop
+- [ ] Discussioni, commenti, apprezzamenti e salvati in Cloud
+- [ ] Accesso reale e consenso; nessuna falsa verifica SPID
+- [ ] Contenuti documentati e fonti ufficiali
+- [ ] Test e verifica flusso autenticato
+- [ ] SPID/CIE: in attesa di accordo con gestore accreditato
+- [ ] Funzioni avanzate (firme, sondaggi, gruppi, dialoghi, ruoli): già dentro l'unico social ma ancora dimostrative e locali; collegarle al Cloud una alla volta
+- [x] Archivio di dati reali con fonte (Eurostat, NATO, testi ufficiali) e 8 dossier a due posizioni
+- [x] Fact-check dei post: confronto a due lati senza IA; verifica con IA vincolata all'archivio (da provare con chiave e account reali)
+- [x] Dialogo: stanze dai dossier, Confronto, «Chiedi la fonte», verifica per messaggio (restano locali)
+- [ ] Rendere l'archivio aggiornabile in automatico (attività programmata) e collegare i dati della sezione «Dati pubblici» alla stessa fonte
+- [ ] Portare il Dialogo nel Cloud (stanze condivise tra account, moderazione umana)
+- [ ] Altri dossier (giustizia, scuola, trasporti, fisco) con lo stesso metodo
