@@ -1,0 +1,937 @@
+{
+ "documenti": [
+  {
+   "id": "cost11",
+   "titolo": "Costituzione, art. 11",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/principi-fondamentali/articolo-11",
+   "tipo": "Legge",
+   "sintesi": "L'Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli e come mezzo di risoluzione delle controversie internazionali, e accetta limitazioni di sovranità per un ordinamento che assicuri pace e giustizia tra le nazioni."
+  },
+  {
+   "id": "cost32",
+   "titolo": "Costituzione, art. 32",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-ii/articolo-32",
+   "tipo": "Legge",
+   "sintesi": "La Repubblica tutela la salute come diritto fondamentale dell'individuo e interesse della collettività e garantisce cure gratuite agli indigenti."
+  },
+  {
+   "id": "cost36",
+   "titolo": "Costituzione, art. 36",
+   "ente": "Senato della Repubblica",
+   "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-iii/articolo-36",
+   "tipo": "Legge",
+   "sintesi": "Il lavoratore ha diritto a una retribuzione proporzionata alla quantità e qualità del lavoro e comunque sufficiente ad assicurare a sé e alla famiglia un'esistenza libera e dignitosa. La norma non indica una cifra: la determinazione concreta è lasciata alla legislazione ordinaria."
+  },
+  {
+   "id": "cost81",
+   "titolo": "Legge costituzionale 20 aprile 2012, n. 1 (nuovo art. 81 Cost.)",
+   "ente": "Normattiva",
+   "url": "https://www.normattiva.it/eli/id/2012/04/23/012G0064/ORIGINAL",
+   "tipo": "Legge",
+   "sintesi": "Introduce in Costituzione il principio dell'equilibrio tra entrate e spese del bilancio dello Stato, tenendo conto delle fasi avverse e favorevoli del ciclo economico. In vigore dall'8 maggio 2012."
+  },
+  {
+   "id": "dir2041",
+   "titolo": "Direttiva (UE) 2022/2041 sui salari minimi adeguati",
+   "ente": "Parlamento europeo e Consiglio, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/dir/2022/2041/oj",
+   "tipo": "Legge",
+   "sintesi": "Crea un quadro per salari minimi adeguati e per la contrattazione collettiva. Non obbliga gli Stati dove i salari sono fissati solo da contratti collettivi a introdurre un minimo legale (art. 1, par. 4). Se la copertura della contrattazione è sotto l'80% serve un piano d'azione per aumentarla (art. 4, par. 2)."
+  },
+  {
+   "id": "cgue_c1923",
+   "titolo": "Corte di giustizia UE, causa C-19/23 (Danimarca/Parlamento e Consiglio)",
+   "ente": "Corte di giustizia dell'Unione europea",
+   "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2025-11/cp250136it.pdf",
+   "tipo": "Sentenza",
+   "sintesi": "L'11 novembre 2025 la Corte ha confermato la validità di gran parte della direttiva sui salari minimi e ha annullato due disposizioni, tra cui quella che elencava i criteri per fissare i minimi legali. La Danimarca chiedeva l'annullamento dell'intera direttiva."
+  },
+  {
+   "id": "eurostat_mw",
+   "titolo": "Eurostat, minimi salariali mensili (earn_mw_cur)",
+   "ente": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table?lang=it",
+   "tipo": "Dati",
+   "sintesi": "Il dataset elenca i salari minimi legali dei paesi UE che li prevedono (per esempio la Germania). Nella versione aggiornata al 31 luglio 2026 non contiene valori per l'Italia, che non ha un minimo fissato per legge."
+  },
+  {
+   "id": "adi",
+   "titolo": "Decreto-legge 4 maggio 2023, n. 48 (Assegno di inclusione)",
+   "ente": "Normattiva",
+   "url": "https://www.normattiva.it/eli/id/2023/05/04/23G00057/CONSOLIDATED",
+   "tipo": "Legge",
+   "sintesi": "Istituisce dal 1° gennaio 2024 l'Assegno di inclusione come misura nazionale contro la povertà e l'esclusione sociale, al posto del Reddito di cittadinanza. È destinato a nuclei con almeno un minore, una persona con disabilità, un over 60 o in condizioni di svantaggio; per gli altri adulti occupabili esiste il Supporto per la formazione e il lavoro."
+  },
+  {
+   "id": "reg2024_1263",
+   "titolo": "Regolamento (UE) 2024/1263 (riforma del Patto di stabilità e crescita)",
+   "ente": "Parlamento europeo e Consiglio, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1263/oj",
+   "tipo": "Legge",
+   "sintesi": "È il 'braccio preventivo' della riforma delle regole di bilancio UE, in vigore dal 30 aprile 2024: ogni paese segue un percorso pluriennale di spesa netta. Il testo afferma anche che serve un livello adeguato di investimenti pubblici."
+  },
+  {
+   "id": "nato_aja",
+   "titolo": "Dichiarazione del vertice NATO dell'Aia, 25 giugno 2025",
+   "ente": "NATO",
+   "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+   "tipo": "Accordo",
+   "sintesi": "Gli alleati si impegnano a investire il 5% del PIL l'anno in difesa e sicurezza entro il 2035: almeno il 3,5% per le esigenze 'core' di difesa e fino all'1,5% per spese collegate (infrastrutture, cybersicurezza, resilienza, base industriale)."
+  },
+  {
+   "id": "nato_spesa",
+   "titolo": "NATO, Defence Expenditure of NATO Countries (2014-2025)",
+   "ente": "NATO",
+   "url": "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+   "tipo": "Dati",
+   "sintesi": "Stima per l'Italia: 1,13% del PIL nel 2014 e 2,01% nel 2025. La definizione NATO è diversa da quelle nazionali ed Eurostat (include per esempio le pensioni dei militari), quindi le cifre possono divergere molto da quelle dei bilanci."
+  },
+  {
+   "id": "pniec2024",
+   "titolo": "PNIEC 2024: aggiornamento del Piano nazionale integrato energia e clima",
+   "ente": "Camera dei deputati (dossier)",
+   "url": "https://documenti.camera.it/leg19/dossier/pdf/PP003AP.pdf",
+   "tipo": "Piano",
+   "sintesi": "Il piano aggiornato è stato inviato alla Commissione europea il 1° luglio 2024 e fissa per l'Italia l'obiettivo del 39,4% di rinnovabili nei consumi finali lordi di energia al 2030."
+  },
+  {
+   "id": "patto_ue",
+   "titolo": "Patto UE sulla migrazione e l'asilo",
+   "ente": "Consiglio dell'Unione europea",
+   "url": "https://www.consilium.europa.eu/it/policies/eu-pact-migration-asylum/",
+   "tipo": "Legge",
+   "sintesi": "Pacchetto di norme adottato dal Consiglio il 14 maggio 2024, applicabile dal 12 giugno 2026: controlli alle frontiere, procedure di asilo comuni, rimpatri e un meccanismo di solidarietà tra Stati membri."
+  },
+  {
+   "id": "flussi",
+   "titolo": "Decreto flussi 2026-2028 (DPCM 2 ottobre 2025)",
+   "ente": "Ministero del Lavoro e delle Politiche sociali",
+   "url": "https://lavoro.gov.it/priorita/pagine/flussi-2026-2028-pubblicato-il-decreto-da-oltre-497mila-ingressi",
+   "tipo": "Legge",
+   "sintesi": "Programma l'ingresso regolare di 497.550 lavoratori di paesi terzi nel triennio: 164.850 nel 2026, 165.850 nel 2027 e 166.850 nel 2028, per lavoro subordinato stagionale e non stagionale e per lavoro autonomo."
+  },
+  {
+   "id": "sipri_sole",
+   "titolo": "SIPRI e NATO: stime diverse sulla spesa militare italiana 2025",
+   "ente": "Il Sole 24 Ore",
+   "url": "https://en.ilsole24ore.com/art/in-2025-military-expenditure-in-italy-grows-20-per-cent-but-is-below-2-per-cent-gdp-AIurgqkC",
+   "tipo": "Articolo",
+   "sintesi": "L'articolo riferisce che per il 2025 lo SIPRI stima una crescita della spesa militare italiana di circa il 20%, ma sotto il 2% del PIL, e segnala divergenze significative tra le cifre SIPRI e quelle NATO."
+  }
+ ],
+ "dossier": [
+  {
+   "id": "salari-lavoro",
+   "titolo": "Salari e lavoro",
+   "domanda": "L'Italia dovrebbe introdurre un salario minimo fissato per legge?",
+   "parole": [
+    "salario minimo",
+    "stipendi",
+    "stipendio",
+    "salari",
+    "9 euro",
+    "contrattazione",
+    "contratti collettivi",
+    "lavoro povero",
+    "occupazione",
+    "disoccupazione",
+    "neet",
+    "lavoro",
+    "ccnl"
+   ],
+   "indicatori": [
+    "salario_netto_pps",
+    "occupazione",
+    "disoccupazione_giovani",
+    "neet",
+    "laureati"
+   ],
+   "documenti": [
+    "cost36",
+    "dir2041",
+    "cgue_c1923",
+    "eurostat_mw"
+   ],
+   "contesto": [
+    "L'Italia non ha un salario minimo fissato per legge: i minimi sono quelli dei contratti collettivi nazionali.",
+    "Il tasso di occupazione 20-64 anni è {occupazione:IT}% contro {occupazione:UE}% nella media UE ({occupazione:anno}); nel 2019 era {occupazione:IT@2019}% contro {occupazione:UE@2019}%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Serve un minimo di legge",
+     "sintesi": "Una soglia uguale per tutti renderebbe verificabile il principio costituzionale della retribuzione sufficiente.",
+     "argomenti": [
+      {
+       "t": "Un minimo legale darebbe una soglia uniforme e controllabile: l'art. 36 della Costituzione chiede una retribuzione sufficiente a un'esistenza dignitosa, ma non indica una cifra.",
+       "tipo": "lettura",
+       "doc": [
+        "cost36"
+       ]
+      },
+      {
+       "t": "Il salario netto di un lavoratore single con il salario medio, a parità di potere d'acquisto, è {salario_netto_pps:IT} euro in Italia contro {salario_netto_pps:UE} nella media UE ({salario_netto_pps:anno}): resta sotto la media.",
+       "tipo": "fatto",
+       "dati": [
+        "salario_netto_pps"
+       ],
+       "ctrl": [
+        "v('salario_netto_pps','IT')<v('salario_netto_pps','UE')"
+       ]
+      },
+      {
+       "t": "A livello europeo esiste una direttiva sui salari minimi adeguati, che la Corte di giustizia ha confermato in gran parte l'11 novembre 2025: chi sostiene il minimo legale la indica come un quadro di riferimento già disponibile.",
+       "tipo": "fatto",
+       "doc": [
+        "dir2041",
+        "cgue_c1923"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Meglio rafforzare i contratti collettivi",
+     "sintesi": "I minimi li fissano già i contratti nazionali: il lavoro da fare è farli rispettare e rinnovare.",
+     "argomenti": [
+      {
+       "t": "La direttiva europea non obbliga a introdurre un minimo legale dove i salari sono fissati solo da contratti collettivi; chiede un piano d'azione solo se la copertura contrattuale è sotto l'80%.",
+       "tipo": "fatto",
+       "doc": [
+        "dir2041"
+       ]
+      },
+      {
+       "t": "La distanza dalla media UE si è ridotta: lo stesso salario netto era {salario_netto_pps:IT@2019} euro in Italia contro {salario_netto_pps:UE@2019} nella media UE nel 2019, mentre nel {salario_netto_pps:anno} è {salario_netto_pps:IT} contro {salario_netto_pps:UE}.",
+       "tipo": "fatto",
+       "dati": [
+        "salario_netto_pps"
+       ],
+       "ctrl": [
+        "v('salario_netto_pps','UE')-v('salario_netto_pps','IT')<v('salario_netto_pps','UE','2019')-v('salario_netto_pps','IT','2019')"
+       ]
+      },
+      {
+       "t": "Un minimo di legge, sostiene questa lettura, rischia di diventare il livello di riferimento al posto di contratti più favorevoli. Il nodo sarebbe anche l'occupazione: {occupazione:IT}% contro {occupazione:UE}% nell'UE e {neet:IT}% di giovani NEET contro {neet:UE}%.",
+       "tipo": "lettura",
+       "dati": [
+        "occupazione",
+        "neet"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Il dato sul salario netto riguarda un caso tipo (persona sola, senza figli, salario medio) e deriva da simulazioni fiscali: non misura i lavoratori con le paghe più basse.",
+    "Nell'archivio non ci sono i minimi tabellari dei singoli contratti né la quota di lavoratori coperti da un contratto: servono dati CNEL e INPS.",
+    "I dati a parità di potere d'acquisto confrontano i paesi, non le differenze di prezzi tra città italiane."
+   ]
+  },
+  {
+   "id": "poverta",
+   "titolo": "Povertà",
+   "domanda": "Le misure contro la povertà sono adeguate?",
+   "parole": [
+    "povertà",
+    "poveri",
+    "reddito di cittadinanza",
+    "assegno di inclusione",
+    "adi",
+    "isee",
+    "esclusione sociale",
+    "sussidio",
+    "bonus",
+    "disuguaglianza"
+   ],
+   "indicatori": [
+    "arope",
+    "rischio_poverta",
+    "casa_sovraccarico_poveri",
+    "disoccupazione"
+   ],
+   "documenti": [
+    "adi"
+   ],
+   "contesto": [
+    "Dal 1° gennaio 2024 il Reddito di cittadinanza è stato sostituito dall'Assegno di inclusione e dal Supporto per la formazione e il lavoro."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Il sostegno è insufficiente o troppo selettivo",
+     "sintesi": "La povertà resta sopra la media europea e la misura attuale esclude alcune famiglie.",
+     "argomenti": [
+      {
+       "t": "Il {arope:IT}% degli italiani è a rischio di povertà o esclusione sociale contro il {arope:UE}% nell'UE ({arope:anno}); il rischio di povertà, calcolato al 60% del reddito mediano, è {rischio_poverta:IT}% contro {rischio_poverta:UE}%.",
+       "tipo": "fatto",
+       "dati": [
+        "arope",
+        "rischio_poverta"
+       ],
+       "ctrl": [
+        "v('arope','IT')>v('arope','UE')",
+        "v('rischio_poverta','IT')>v('rischio_poverta','UE')"
+       ]
+      },
+      {
+       "t": "L'Assegno di inclusione è riservato a nuclei con almeno un minore, una persona con disabilità, un over 60 o in condizione di svantaggio: chi lo critica sostiene che lasci scoperti adulti poveri in età di lavoro.",
+       "tipo": "lettura",
+       "doc": [
+        "adi"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà, il {casa_sovraccarico_poveri:IT}% spende oltre il 40% del reddito per la casa ({casa_sovraccarico_poveri:anno}): per chi è povero la casa pesa molto.",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Meglio misure mirate e legate al lavoro",
+     "sintesi": "Il rischio povertà scende e la strada è il lavoro, con aiuti concentrati su chi non può lavorare.",
+     "argomenti": [
+      {
+       "t": "Gli indicatori sono in miglioramento: persone a rischio di povertà o esclusione {arope:IT@2019}% nel 2019 e {arope:IT}% nel {arope:anno}; disoccupazione dal {disoccupazione:IT@2019}% al {disoccupazione:IT}%.",
+       "tipo": "fatto",
+       "dati": [
+        "arope",
+        "disoccupazione"
+       ],
+       "ctrl": [
+        "v('arope','IT')<v('arope','IT','2019')",
+        "v('disoccupazione','IT')<v('disoccupazione','IT','2019')"
+       ]
+      },
+      {
+       "t": "La nuova disciplina separa chi può lavorare da chi non può: per i primi il Supporto per la formazione e il lavoro, per i nuclei con minori, disabili o over 60 l'Assegno di inclusione. Chi la sostiene ritiene che gli aiuti vadano concentrati dove il lavoro non è un'opzione.",
+       "tipo": "lettura",
+       "doc": [
+        "adi"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà la quota che spende oltre il 40% del reddito per la casa è {casa_sovraccarico_poveri:IT}% in Italia contro {casa_sovraccarico_poveri:UE}% nell'UE ({casa_sovraccarico_poveri:anno}), meno della media europea.",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ],
+       "ctrl": [
+        "v('casa_sovraccarico_poveri','IT')<v('casa_sovraccarico_poveri','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Gli indicatori Eurostat vengono da un'indagine campionaria sui redditi (EU-SILC) e possono variare molto da un anno all'altro: il dato sulla casa per i più poveri, per esempio, è molto cambiato dal 2019.",
+    "Nell'archivio non ci sono i dati INPS sul numero di beneficiari dell'Assegno di inclusione né il confronto con il Reddito di cittadinanza.",
+    "Il rischio di povertà è un indicatore relativo (rispetto al reddito mediano del paese): non misura la povertà assoluta."
+   ]
+  },
+  {
+   "id": "debito",
+   "titolo": "Debito e conti pubblici",
+   "domanda": "Il debito pubblico è un vincolo da rispettare o si può spendere di più per crescere?",
+   "parole": [
+    "debito",
+    "debito pubblico",
+    "deficit",
+    "patto di stabilità",
+    "interessi",
+    "spread",
+    "austerità",
+    "conti pubblici",
+    "manovra",
+    "bilancio",
+    "pareggio di bilancio",
+    "tasse"
+   ],
+   "indicatori": [
+    "debito",
+    "deficit",
+    "interessi",
+    "spesa_vecchiaia"
+   ],
+   "documenti": [
+    "cost81",
+    "reg2024_1263"
+   ],
+   "contesto": [
+    "Il debito pubblico lordo è {debito:IT}% del PIL contro {debito:UE}% nella media UE ({debito:anno}). Il saldo di bilancio è {deficit:IT}% del PIL (negativo = deficit) contro {deficit:UE}% nella media UE."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Ridurre il debito è una priorità",
+     "sintesi": "Gli interessi sottraggono risorse ai servizi e la Costituzione chiede equilibrio di bilancio.",
+     "argomenti": [
+      {
+       "t": "L'Italia spende per interessi il {interessi:IT}% del PIL contro {interessi:UE}% nella media UE ({interessi:anno}): sono risorse che non vanno a servizi o investimenti.",
+       "tipo": "fatto",
+       "dati": [
+        "interessi"
+       ],
+       "ctrl": [
+        "v('interessi','IT')>v('interessi','UE')"
+       ]
+      },
+      {
+       "t": "L'art. 81 della Costituzione, nella versione del 2012, impone allo Stato di assicurare l'equilibrio tra entrate e spese tenendo conto del ciclo economico.",
+       "tipo": "fatto",
+       "doc": [
+        "cost81"
+       ]
+      },
+      {
+       "t": "Con un debito molto sopra la media UE, sostiene questa lettura, un'espansione della spesa espone il paese a tassi più alti e a minore autonomia nelle scelte future.",
+       "tipo": "lettura",
+       "dati": [
+        "debito"
+       ],
+       "ctrl": [
+        "v('debito','IT')>v('debito','UE')"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Servono più investimenti per crescere",
+     "sintesi": "Il debito scende con la crescita, non con i tagli, e le regole europee riconoscono il ruolo degli investimenti.",
+     "argomenti": [
+      {
+       "t": "Il saldo di bilancio è migliorato: {deficit:IT@2022}% del PIL nel 2022, {deficit:IT}% nel {deficit:anno}. Il debito, però, è risalito: {debito:IT@2023}% nel 2023 e {debito:IT}% nel {debito:anno}.",
+       "tipo": "fatto",
+       "dati": [
+        "deficit",
+        "debito"
+       ],
+       "ctrl": [
+        "v('deficit','IT','2022')<v('deficit','IT')",
+        "v('debito','IT')>v('debito','IT','2023')"
+       ]
+      },
+      {
+       "t": "Il regolamento europeo del 2024 sulle regole di bilancio afferma che serve un livello adeguato di investimenti pubblici, accanto a percorsi pluriennali di spesa netta.",
+       "tipo": "fatto",
+       "doc": [
+        "reg2024_1263"
+       ]
+      },
+      {
+       "t": "La spesa pubblica per la vecchiaia è {spesa_vecchiaia:IT}% del PIL contro {spesa_vecchiaia:UE}% nell'UE ({spesa_vecchiaia:anno}): chi sostiene questa posizione ne deduce che il bilancio ha poco margine per investimenti, a meno che cresca il PIL.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_vecchiaia"
+       ],
+       "ctrl": [
+        "v('spesa_vecchiaia','IT')>v('spesa_vecchiaia','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Il rapporto debito/PIL dipende anche dalla crescita del PIL e dall'inflazione, non solo dai saldi di bilancio.",
+    "I dati sono nella definizione di Maastricht usata da Eurostat; la spesa per interessi e le previsioni future non sono confrontabili con le stime del governo senza controllare le definizioni.",
+    "Nell'archivio non ci sono le previsioni su crescita e tassi, che sono decisive per giudicare la sostenibilità."
+   ]
+  },
+  {
+   "id": "sanita",
+   "titolo": "Sanità pubblica",
+   "domanda": "La sanità pubblica è sotto-finanziata o il problema è come si spende?",
+   "parole": [
+    "sanità",
+    "sanitaria",
+    "ssn",
+    "ospedali",
+    "liste d'attesa",
+    "medici",
+    "infermieri",
+    "pronto soccorso",
+    "sanità privata",
+    "ticket",
+    "tagli alla sanità"
+   ],
+   "indicatori": [
+    "spesa_sanita",
+    "spesa_sanita_famiglie",
+    "interessi",
+    "spesa_vecchiaia"
+   ],
+   "documenti": [
+    "cost32"
+   ],
+   "contesto": [
+    "La spesa pubblica per la sanità è {spesa_sanita:IT}% del PIL contro {spesa_sanita:UE}% nella media UE ({spesa_sanita:anno}); nel 2019 era {spesa_sanita:IT@2019}% contro {spesa_sanita:UE@2019}%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Servono più risorse al servizio pubblico",
+     "sintesi": "La spesa pubblica è sotto la media UE e le famiglie pagano di tasca propria più che altrove.",
+     "argomenti": [
+      {
+       "t": "La spesa pubblica per la sanità è {spesa_sanita:IT}% del PIL contro {spesa_sanita:UE}% nell'UE ({spesa_sanita:anno}).",
+       "tipo": "fatto",
+       "dati": [
+        "spesa_sanita"
+       ],
+       "ctrl": [
+        "v('spesa_sanita','IT')<v('spesa_sanita','UE')"
+       ]
+      },
+      {
+       "t": "Le famiglie pagano direttamente il {spesa_sanita_famiglie:IT@2024}% della spesa sanitaria totale in Italia contro {spesa_sanita_famiglie:UE@2024}% nell'UE (2024): chi chiede più fondi vede in questo il segno di un servizio che non copre tutto.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_sanita_famiglie"
+       ],
+       "ctrl": [
+        "v('spesa_sanita_famiglie','IT','2024')>v('spesa_sanita_famiglie','UE','2024')"
+       ]
+      },
+      {
+       "t": "L'art. 32 della Costituzione tutela la salute come diritto fondamentale dell'individuo e interesse della collettività.",
+       "tipo": "fatto",
+       "doc": [
+        "cost32"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Prima conta come e dove si spende",
+     "sintesi": "Le risorse sono limitate: interessi e pensioni pesano sul bilancio e l'efficienza conta quanto l'importo.",
+     "argomenti": [
+      {
+       "t": "Il bilancio pubblico ha altre voci pesanti: gli interessi sul debito valgono {interessi:IT}% del PIL nel {interessi:anno} (UE {interessi:UE}%) e la spesa per la vecchiaia {spesa_vecchiaia:IT}% nel {spesa_vecchiaia:anno} (UE {spesa_vecchiaia:UE}%).",
+       "tipo": "fatto",
+       "dati": [
+        "interessi",
+        "spesa_vecchiaia"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ricorda che la spesa in percentuale del PIL dipende anche dalla crescita del PIL, e che i risultati dipendono dall'organizzazione dei servizi e delle liste d'attesa, non solo dai fondi.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La sanità è gestita dalle Regioni: la media nazionale nasconde differenze forti tra territori che nell'archivio non compaiono.",
+    "La spesa in rapporto al PIL non misura la qualità dei servizi né i tempi di attesa; servono dati AGENAS e Ministero della Salute.",
+    "La definizione COFOG 'salute' (spesa pubblica) è diversa dalla spesa sanitaria totale: la quota pagata dalle famiglie viene da un'altra fonte (sistema dei conti della salute)."
+   ]
+  },
+  {
+   "id": "difesa",
+   "titolo": "Spesa per la difesa",
+   "domanda": "L'Italia deve aumentare la spesa per la difesa fino al 3,5% o al 5% del PIL?",
+   "parole": [
+    "difesa",
+    "spesa militare",
+    "nato",
+    "armi",
+    "riarmo",
+    "guerra",
+    "ucraina",
+    "5%",
+    "3,5%",
+    "esercito",
+    "pace"
+   ],
+   "indicatori": [
+    "spesa_difesa",
+    "spesa_difesa_nato",
+    "spesa_sanita",
+    "interessi"
+   ],
+   "documenti": [
+    "nato_aja",
+    "nato_spesa",
+    "cost11",
+    "sipri_sole"
+   ],
+   "contesto": [
+    "Secondo la definizione NATO la spesa italiana è stimata a {spesa_difesa_nato:IT}% del PIL nel 2025 (era {spesa_difesa_nato:IT@2014}% nel 2014); secondo la definizione Eurostat è {spesa_difesa:IT}% nel {spesa_difesa:anno}. Le due cifre non sono confrontabili perché contano voci diverse."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Sì, per rispettare gli impegni e per la sicurezza",
+     "sintesi": "L'Italia ha firmato l'impegno NATO e la sicurezza europea richiede più investimenti.",
+     "argomenti": [
+      {
+       "t": "Al vertice dell'Aia del 25 giugno 2025 gli alleati si sono impegnati a investire il 5% del PIL entro il 2035, di cui almeno il 3,5% in spesa di difesa 'core' e fino all'1,5% in spese collegate.",
+       "tipo": "fatto",
+       "doc": [
+        "nato_aja"
+       ]
+      },
+      {
+       "t": "La spesa italiana, nella definizione NATO, è passata da {spesa_difesa_nato:IT@2014}% a {spesa_difesa_nato:IT}% del PIL tra il 2014 e il {spesa_difesa_nato:anno}: chi sostiene questa posizione la legge come un percorso già avviato, da proseguire.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_difesa_nato"
+       ],
+       "doc": [
+        "nato_spesa"
+       ],
+       "ctrl": [
+        "v('spesa_difesa_nato','IT')>v('spesa_difesa_nato','IT','2014')"
+       ]
+      },
+      {
+       "t": "Con una spesa Eurostat per la difesa di {spesa_difesa:IT}% del PIL contro {spesa_difesa:UE}% nell'UE ({spesa_difesa:anno}), sostengono i favorevoli, l'Italia parte da un livello basso rispetto ai partner europei.",
+       "tipo": "lettura",
+       "dati": [
+        "spesa_difesa"
+       ],
+       "ctrl": [
+        "v('spesa_difesa','IT')<v('spesa_difesa','UE')"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "No, ci sono priorità più urgenti",
+     "sintesi": "Servono scuola e sanità prima delle armi, e i conti pubblici non reggono un aumento così grande.",
+     "argomenti": [
+      {
+       "t": "L'art. 11 della Costituzione ripudia la guerra come strumento di offesa e come mezzo di risoluzione delle controversie: chi si oppone lo richiama per chiedere che la sicurezza passi da diplomazia e cooperazione.",
+       "tipo": "lettura",
+       "doc": [
+        "cost11"
+       ]
+      },
+      {
+       "t": "Spendere di più per la difesa riduce lo spazio per altre voci: la sanità pubblica vale {spesa_sanita:IT}% del PIL nel {spesa_sanita:anno} e gli interessi sul debito {interessi:IT}% nel {interessi:anno} (UE {interessi:UE}%).",
+       "tipo": "fatto",
+       "dati": [
+        "spesa_sanita",
+        "interessi"
+       ]
+      },
+      {
+       "t": "Le stime sulla spesa italiana non coincidono: lo SIPRI e la NATO danno cifre diverse per il 2025, e lo SIPRI la colloca sotto il 2% del PIL.",
+       "tipo": "fatto",
+       "doc": [
+        "sipri_sole"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La stessa spesa ha tre misure diverse (NATO, Eurostat, SIPRI): prima di discutere una cifra bisogna sapere quale definizione si usa.",
+    "Il 5% dell'Aia è un impegno politico per il 2035 che comprende anche spese per infrastrutture e cybersicurezza: non equivale al 5% di spesa per armi.",
+    "Nell'archivio non ci sono i costi stimati dell'aumento né il confronto con la spesa degli altri paesi UE nella definizione NATO."
+   ]
+  },
+  {
+   "id": "casa",
+   "titolo": "Casa e affitti",
+   "domanda": "In Italia c'è un'emergenza abitativa?",
+   "parole": [
+    "casa",
+    "affitti",
+    "affitto",
+    "mutuo",
+    "prezzi delle case",
+    "emergenza abitativa",
+    "alloggi",
+    "studenti",
+    "case popolari",
+    "edilizia",
+    "canone"
+   ],
+   "indicatori": [
+    "prezzi_case",
+    "affitti",
+    "casa_sovraccarico",
+    "casa_sovraccarico_poveri",
+    "proprietari"
+   ],
+   "documenti": [],
+   "contesto": [
+    "Il {proprietari:IT}% degli italiani vive in una casa di proprietà contro {proprietari:UE}% nella media UE ({proprietari:anno})."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Sì, per chi non ha casa di proprietà il problema è serio",
+     "sintesi": "Gli affitti crescono e per chi è povero la casa assorbe una quota grande del reddito.",
+     "argomenti": [
+      {
+       "t": "L'indice dei prezzi degli affitti (2015 = 100) è passato da {affitti:IT@2019} nel 2019 a {affitti:IT} nel {affitti:anno}.",
+       "tipo": "fatto",
+       "dati": [
+        "affitti"
+       ],
+       "ctrl": [
+        "v('affitti','IT')>v('affitti','IT','2019')"
+       ]
+      },
+      {
+       "t": "Tra le persone sotto la soglia di povertà, il {casa_sovraccarico_poveri:IT}% spende oltre il 40% del reddito per la casa ({casa_sovraccarico_poveri:anno}).",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico_poveri"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione osserva che le medie nazionali nascondono le grandi città e le aree universitarie, dove gli affitti pesano di più e dove vivono molti studenti e lavoratori giovani in affitto.",
+       "tipo": "lettura"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "No, non come altrove in Europa",
+     "sintesi": "I prezzi sono cresciuti meno e il peso dei costi abitativi è inferiore alla media UE.",
+     "argomenti": [
+      {
+       "t": "L'indice dei prezzi delle abitazioni (2015 = 100) è {prezzi_case:IT} in Italia contro {prezzi_case:UE} nella media UE ({prezzi_case:anno}): in Italia i prezzi sono saliti molto meno.",
+       "tipo": "fatto",
+       "dati": [
+        "prezzi_case"
+       ],
+       "ctrl": [
+        "v('prezzi_case','IT')<v('prezzi_case','UE')"
+       ]
+      },
+      {
+       "t": "Le persone che spendono oltre il 40% del reddito per la casa sono il {casa_sovraccarico:IT}% in Italia contro {casa_sovraccarico:UE}% nell'UE ({casa_sovraccarico:anno}).",
+       "tipo": "fatto",
+       "dati": [
+        "casa_sovraccarico"
+       ],
+       "ctrl": [
+        "v('casa_sovraccarico','IT')<v('casa_sovraccarico','UE')"
+       ]
+      },
+      {
+       "t": "Gli affitti sono cresciuti meno che nella media europea: indice {affitti:IT} contro {affitti:UE} nel {affitti:anno} (2015 = 100).",
+       "tipo": "fatto",
+       "dati": [
+        "affitti"
+       ],
+       "ctrl": [
+        "v('affitti','IT')<v('affitti','UE')"
+       ]
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Sono medie nazionali: non dicono nulla sulle differenze tra Milano, Roma o i piccoli comuni, né sulla disponibilità di alloggi in affitto.",
+    "L'indicatore dei costi abitativi misura il peso sul reddito, non quante persone non trovano casa: nell'archivio non ci sono dati sugli sfratti o sulle liste per le case popolari.",
+    "Gli affitti effettivi nell'indice dei prezzi al consumo non coincidono con i canoni richiesti sul mercato per i nuovi contratti."
+   ]
+  },
+  {
+   "id": "energia",
+   "titolo": "Energia e clima",
+   "domanda": "Come raggiungere gli obiettivi energetici: più rinnovabili o anche altre fonti?",
+   "parole": [
+    "energia",
+    "rinnovabili",
+    "nucleare",
+    "gas",
+    "bollette",
+    "fotovoltaico",
+    "eolico",
+    "clima",
+    "pniec",
+    "transizione ecologica",
+    "emissioni"
+   ],
+   "indicatori": [
+    "rinnovabili"
+   ],
+   "documenti": [
+    "pniec2024"
+   ],
+   "contesto": [
+    "La quota di energia da fonti rinnovabili nei consumi finali lordi è {rinnovabili:IT}% in Italia contro {rinnovabili:UE}% nella media UE ({rinnovabili:anno}). L'obiettivo italiano al 2030 è 39,4%."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Accelerare sulle rinnovabili",
+     "sintesi": "Il ritardo rispetto all'obiettivo 2030 si colma con più impianti e autorizzazioni più rapide.",
+     "argomenti": [
+      {
+       "t": "Nel {rinnovabili:anno} la quota di rinnovabili è {rinnovabili:IT}%, contro un obiettivo italiano del 39,4% al 2030: mancano {rinnovabili:IT-39.4} punti percentuali, quindi servono ritmi di crescita più alti di quelli attuali.",
+       "tipo": "fatto",
+       "dati": [
+        "rinnovabili"
+       ],
+       "doc": [
+        "pniec2024"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')<39.4"
+       ]
+      },
+      {
+       "t": "La media UE è {rinnovabili:UE}%: l'Italia è sotto, dopo essere stata oltre il 20% nel 2020 ({rinnovabili:IT@2020}%).",
+       "tipo": "fatto",
+       "dati": [
+        "rinnovabili"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')<v('rinnovabili','UE')"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ritiene che il vantaggio delle rinnovabili sia ridurre la dipendenza dall'estero e che il ritardo dipenda soprattutto da tempi di autorizzazione e reti elettriche.",
+       "tipo": "lettura"
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Servono anche altre fonti, a partire da una scelta sul nucleare",
+     "sintesi": "Con il ritmo osservato l'obiettivo è lontano: servono fonti programmabili e sicurezza degli approvvigionamenti.",
+     "argomenti": [
+      {
+       "t": "Dal 2019 la quota italiana è passata da {rinnovabili:IT@2019}% a {rinnovabili:IT}% ({rinnovabili:anno}), mentre l'obiettivo per il 2030 è 39,4%: chi sostiene questa posizione ritiene che il ritmo osservato non basti da solo.",
+       "tipo": "lettura",
+       "dati": [
+        "rinnovabili"
+       ],
+       "doc": [
+        "pniec2024"
+       ],
+       "ctrl": [
+        "v('rinnovabili','IT')>v('rinnovabili','IT','2019')",
+        "v('rinnovabili','IT')<39.4"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione chiede neutralità tecnologica: le rinnovabili sole, sostiene, non bastano a garantire energia continua e prezzi stabili, quindi servono anche gas e nucleare nel mix.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "La quota di rinnovabili misura i consumi finali di tutte le forme di energia (elettricità, calore, trasporti), non solo l'elettricità, dove la quota è molto più alta.",
+    "Nell'archivio non ci sono i costi di produzione, le emissioni né i tempi di costruzione delle diverse fonti.",
+    "Le posizioni sul nucleare non hanno dati nell'archivio: possono essere verificate solo con fonti tecniche specifiche (ENEA, Terna, IEA)."
+   ]
+  },
+  {
+   "id": "immigrazione",
+   "titolo": "Immigrazione e demografia",
+   "domanda": "Come rispondere al calo delle nascite e all'immigrazione?",
+   "parole": [
+    "immigrazione",
+    "immigrati",
+    "migranti",
+    "asilo",
+    "sbarchi",
+    "flussi",
+    "decreto flussi",
+    "natalità",
+    "denatalità",
+    "demografia",
+    "rimpatri",
+    "integrazione",
+    "cittadinanza"
+   ],
+   "indicatori": [
+    "fertilita",
+    "stranieri_quota",
+    "asilo",
+    "occupazione"
+   ],
+   "documenti": [
+    "flussi",
+    "patto_ue"
+   ],
+   "contesto": [
+    "Il numero medio di figli per donna è sceso da {fertilita:IT@2019} nel 2019 a {fertilita:IT} nel {fertilita:anno}. I residenti con cittadinanza straniera sono il {stranieri_quota:IT}% della popolazione ({stranieri_quota:anno}), contro {stranieri_quota:UE}% nella media UE."
+   ],
+   "posizioni": [
+    {
+     "id": "A",
+     "etichetta": "Più canali regolari e integrazione",
+     "sintesi": "Il calo demografico e la carenza di lavoratori rendono necessari ingressi regolari e inclusione.",
+     "argomenti": [
+      {
+       "t": "Il decreto flussi 2026-2028 programma 497.550 ingressi regolari di lavoratori (164.850 nel 2026): chi sostiene questa posizione lo cita come riconoscimento che il lavoro straniero serve al mercato del lavoro.",
+       "tipo": "fatto",
+       "doc": [
+        "flussi"
+       ]
+      },
+      {
+       "t": "La fecondità è {fertilita:IT} figli per donna ({fertilita:anno}), in calo dal {fertilita:IT@2019} del 2019: senza ingressi la popolazione in età di lavoro si riduce.",
+       "tipo": "lettura",
+       "dati": [
+        "fertilita"
+       ],
+       "ctrl": [
+        "v('fertilita','IT')<v('fertilita','IT','2019')"
+       ]
+      },
+      {
+       "t": "Il tasso di occupazione italiano è {occupazione:IT}% contro {occupazione:UE}% nell'UE ({occupazione:anno}): per questa lettura la priorità è anche far lavorare chi è già presente, comprese le persone straniere.",
+       "tipo": "lettura",
+       "dati": [
+        "occupazione"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "etichetta": "Più controllo degli ingressi irregolari",
+     "sintesi": "Le richieste di asilo sono cresciute e servono controlli, rimpatri e regole europee comuni.",
+     "argomenti": [
+      {
+       "t": "Le prime richieste di asilo in Italia sono passate da {asilo:IT@2020} nel 2020 a {asilo:IT} nel {asilo:anno}.",
+       "tipo": "fatto",
+       "dati": [
+        "asilo"
+       ],
+       "ctrl": [
+        "v('asilo','IT')>v('asilo','IT','2020')"
+       ]
+      },
+      {
+       "t": "Il Patto UE sulla migrazione e l'asilo, applicabile dal 12 giugno 2026, introduce controlli alle frontiere, procedure comuni e rimpatri: chi sostiene il controllo degli ingressi lo indica come lo strumento per gestire i flussi.",
+       "tipo": "fatto",
+       "doc": [
+        "patto_ue"
+       ]
+      },
+      {
+       "t": "Chi sostiene questa posizione ritiene che gli ingressi vadano legati alla capacità di accoglienza e di integrazione, e che i flussi regolari debbano sostituire quelli irregolari, non sommarsi.",
+       "tipo": "lettura"
+      }
+     ]
+    }
+   ],
+   "limiti": [
+    "Le richieste di asilo non coincidono con gli arrivi, né con le persone che restano in Italia: nell'archivio non ci sono i dati del Ministero dell'Interno sugli sbarchi.",
+    "La quota di stranieri residenti dell'UE include cittadini UE che vivono in un altro paese UE.",
+    "Nell'archivio non ci sono dati su costi dell'accoglienza, contributi fiscali e previdenziali o esiti dell'integrazione: sono i punti su cui le due posizioni divergono di più."
+   ]
+  }
+ ]
+}
